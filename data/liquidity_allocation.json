@@ -1,88 +1,88 @@
 {
- "generated_at": "2026-12-01T08:32:56.499434+00:00",
- "as_of": "2026-11-13",
+ "generated_at": "2026-12-02T15:08:54.524047+00:00",
+ "as_of": "2026-11-20",
  "source": "AMMC — statistiques hebdomadaires des OPCVM",
- "source_url": "https://www.ammc.ma/sites/default/files/STAT_OPCVM_HEBDO_AMMC_13112026.xlsx",
- "total_amount_mad": 836424175008,
+ "source_url": "https://www.ammc.ma/sites/default/files/STAT_OPCVM_HEBDO_AMMC%2020-11-2026.xls",
+ "total_amount_mad": 826869289204,
  "categories": [
   {
    "category": "Monétaire",
    "group": "Monétaire",
-   "amount_mad": 151689133968,
-   "share_pct": 18.14,
-   "weekly_pct": 0.0937612569338131,
-   "monthly_pct": 5.64704041211538,
-   "annual_pct": 37.7736759018116,
+   "amount_mad": 149853712832,
+   "share_pct": 18.12,
+   "weekly_pct": -1.20998853922612,
+   "monthly_pct": 4.36872333109742,
+   "annual_pct": 36.1066302133294,
    "funds": 73,
-   "performance_weekly_pct": 0.03852486779942162,
-   "flow_last_week_mad": 83709114,
-   "flow_4w_mad": 30246550432,
-   "flow_8w_mad": 12381908665
+   "performance_weekly_pct": 0.046777850726292855,
+   "flow_last_week_mad": -1906378053,
+   "flow_4w_mad": 4985377524,
+   "flow_8w_mad": 3472584293
   },
   {
    "category": "Obligations CT",
    "group": "Obligataire",
-   "amount_mad": 146539070146,
-   "share_pct": 17.52,
-   "weekly_pct": 2.49434996047501,
-   "monthly_pct": 2.6042736563153,
-   "annual_pct": 29.433121491458,
+   "amount_mad": 143848836726,
+   "share_pct": 17.4,
+   "weekly_pct": -1.8358472021566,
+   "monthly_pct": 0.720615969102948,
+   "annual_pct": 27.0569271518934,
    "funds": 74,
-   "performance_weekly_pct": 0.052688426050389765,
-   "flow_last_week_mad": 3490912533,
-   "flow_4w_mad": 21504732692,
-   "flow_8w_mad": 2919030943
+   "performance_weekly_pct": 0.050410074556033455,
+   "flow_last_week_mad": -2764103874,
+   "flow_4w_mad": 8414391610,
+   "flow_8w_mad": -1437089136
   },
   {
    "category": "Obligations MLT",
    "group": "Obligataire",
-   "amount_mad": 344733615531,
-   "share_pct": 41.22,
-   "weekly_pct": -0.167205628776723,
-   "monthly_pct": -0.428511732567294,
-   "annual_pct": -7.57333930241134,
+   "amount_mad": 343910534572,
+   "share_pct": 41.59,
+   "weekly_pct": -0.238758543447433,
+   "monthly_pct": -0.666247167643459,
+   "annual_pct": -7.79401585124992,
    "funds": 219,
-   "performance_weekly_pct": 0.05545928687240967,
-   "flow_last_week_mad": -768886436,
-   "flow_4w_mad": -2700066273,
-   "flow_8w_mad": -4039802864
+   "performance_weekly_pct": 0.11868212791375193,
+   "flow_last_week_mad": -1232218150,
+   "flow_4w_mad": -3800596620,
+   "flow_8w_mad": -5507495945
   },
   {
    "category": "Diversifiés",
    "group": "Diversifié",
-   "amount_mad": 106263884289,
-   "share_pct": 12.7,
-   "weekly_pct": -0.513139674132001,
-   "monthly_pct": 1.30033205220637,
-   "annual_pct": 3.42444088132071,
+   "amount_mad": 105501588581,
+   "share_pct": 12.76,
+   "weekly_pct": -0.717361042254917,
+   "monthly_pct": 0.573642934389434,
+   "annual_pct": 2.68251423426862,
    "funds": 144,
-   "performance_weekly_pct": -0.07593524474423805,
-   "flow_last_week_mad": -466986703,
-   "flow_4w_mad": 479795373,
-   "flow_8w_mad": -1162691650
+   "performance_weekly_pct": -0.8395192646564772,
+   "flow_last_week_mad": 129810072,
+   "flow_4w_mad": -387003741,
+   "flow_8w_mad": -1154382493
   },
   {
    "category": "Actions",
    "group": "Actions",
-   "amount_mad": 71337051022,
-   "share_pct": 8.53,
-   "weekly_pct": 0.858960794022455,
-   "monthly_pct": 6.34082737582087,
-   "annual_pct": -7.60977551506865,
+   "amount_mad": 70052834057,
+   "share_pct": 8.47,
+   "weekly_pct": -1.80021033391235,
+   "monthly_pct": 4.42646881223351,
+   "annual_pct": -9.27299388377115,
    "funds": 121,
-   "performance_weekly_pct": -0.21769686023743554,
-   "flow_last_week_mad": 761514707,
-   "flow_4w_mad": 76121661,
-   "flow_8w_mad": -421909399
+   "performance_weekly_pct": -1.9903507788594759,
+   "flow_last_week_mad": 135640586,
+   "flow_4w_mad": 647118071,
+   "flow_8w_mad": -653635095
   },
   {
    "category": "Contractuel",
    "group": "Contractuel",
-   "amount_mad": 15861420052,
-   "share_pct": 1.9,
-   "weekly_pct": 2.19395260726066,
-   "monthly_pct": 19.2984919227227,
-   "annual_pct": 80.2221809067406,
+   "amount_mad": 13701782435,
+   "share_pct": 1.66,
+   "weekly_pct": -13.6156637291898,
+   "monthly_pct": 3.05521042853017,
+   "annual_pct": 55.6837347890668,
    "funds": 6,
    "performance_weekly_pct": null,
    "flow_last_week_mad": null,
@@ -93,67 +93,36 @@
  "groups": [
   {
    "group": "Obligataire",
-   "amount_mad": 491272685677,
-   "flow_4w_mad": 18804666419,
-   "share_pct": 58.73
+   "amount_mad": 487759371298,
+   "flow_4w_mad": 4613794990,
+   "share_pct": 58.99
   },
   {
    "group": "Monétaire",
-   "amount_mad": 151689133968,
-   "flow_4w_mad": 30246550432,
-   "share_pct": 18.14
+   "amount_mad": 149853712832,
+   "flow_4w_mad": 4985377524,
+   "share_pct": 18.12
   },
   {
    "group": "Diversifié",
-   "amount_mad": 106263884289,
-   "flow_4w_mad": 479795373,
-   "share_pct": 12.7
+   "amount_mad": 105501588581,
+   "flow_4w_mad": -387003741,
+   "share_pct": 12.76
   },
   {
    "group": "Actions",
-   "amount_mad": 71337051022,
-   "flow_4w_mad": 76121661,
-   "share_pct": 8.53
+   "amount_mad": 70052834057,
+   "flow_4w_mad": 647118071,
+   "share_pct": 8.47
   },
   {
    "group": "Contractuel",
-   "amount_mad": 15861420052,
+   "amount_mad": 13701782435,
    "flow_4w_mad": null,
-   "share_pct": 1.9
+   "share_pct": 1.66
   }
  ],
  "weeks": [
-  {
-   "from": "2026-08-07",
-   "to": "2026-08-17",
-   "flows": {
-    "Actions": {
-     "flow_mad": -70524783,
-     "flow_pct": -0.09,
-     "market_effect_mad": -129488312
-    },
-    "Diversifiés": {
-     "flow_mad": 30182033,
-     "flow_pct": 0.027,
-     "market_effect_mad": 68271996
-    },
-    "Monétaire": {
-     "flow_mad": -332153957,
-     "flow_pct": -0.232,
-     "market_effect_mad": 98890525
-    },
-    "Obligations CT": {
-     "flow_mad": 1295131704,
-     "flow_pct": 0.905,
-     "market_effect_mad": 120275613
-    },
-    "Obligations MLT": {
-     "flow_mad": 13524513775,
-     "flow_pct": 3.804,
-     "market_effect_mad": 411331542
-    }
-   }
-  },
   {
    "from": "2026-08-17",
    "to": "2026-08-24",
@@ -494,6 +463,37 @@
      "market_effect_mad": 191507015
     }
    }
+  },
+  {
+   "from": "2026-11-13",
+   "to": "2026-11-20",
+   "flows": {
+    "Actions": {
+     "flow_mad": 135640586,
+     "flow_pct": 0.19,
+     "market_effect_mad": -1419857551
+    },
+    "Diversifiés": {
+     "flow_mad": 129810072,
+     "flow_pct": 0.122,
+     "market_effect_mad": -892105780
+    },
+    "Monétaire": {
+     "flow_mad": -1906378053,
+     "flow_pct": -1.257,
+     "market_effect_mad": 70956917
+    },
+    "Obligations CT": {
+     "flow_mad": -2764103874,
+     "flow_pct": -1.886,
+     "market_effect_mad": 73870455
+    },
+    "Obligations MLT": {
+     "flow_mad": -1232218150,
+     "flow_pct": -0.357,
+     "market_effect_mad": 409137191
+    }
+   }
   }
  ],
  "history": [
@@ -622,8 +622,17 @@
    "Diversifiés": 106263884289,
    "Actions": 71337051022,
    "Contractuel": 15861420052
+  },
+  {
+   "date": "2026-11-20",
+   "Monétaire": 149853712832,
+   "Obligations CT": 143848836726,
+   "Obligations MLT": 343910534572,
+   "Diversifiés": 105501588581,
+   "Actions": 70052834057,
+   "Contractuel": 13701782435
   }
  ],
- "summary": "Sur les 4 dernières semaines, l'épargne OPCVM s'est dirigée vers Monétaire (+30,2 Md MAD), Obligations CT (+21,5 Md MAD) et a quitté Obligations MLT (-2,7 Md MAD) (flux estimés, hors effet de marché).",
+ "summary": "Sur les 4 dernières semaines, l'épargne OPCVM s'est dirigée vers Obligations CT (+8,4 Md MAD), Monétaire (+5,0 Md MAD) et a quitté Obligations MLT (-3,8 Md MAD), Diversifiés (-0,4 Md MAD) (flux estimés, hors effet de marché).",
  "method": "Encours et parts : chiffres officiels AMMC. Flux = actif net fin − actif net début × (1 + performance hebdomadaire de l'indice de la catégorie) : estimation de la collecte nette, l'AMMC ne publiant pas les souscriptions / rachats dans ce fichier."
 }

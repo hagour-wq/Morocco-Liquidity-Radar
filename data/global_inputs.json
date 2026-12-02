@@ -1,27 +1,29 @@
 {
-  "checked_at": "2026-12-01T08:34:16.707070+00:00",
+  "checked_at": "2026-12-02T15:11:15.672562+00:00",
   "verified": true,
   "coverage": 1.0,
   "components": {
     "us10y": {
       "series": "DGS10",
-      "source": "US_TREASURY",
-      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "date": "2026-11-30",
-      "value": 4.93,
-      "change_5obs": 1.0,
-      "score": -1.2,
+      "source": "YAHOO_FINANCE",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=1mo&interval=1d",
+      "date": "2026-12-02",
+      "value": 5.081999778747559,
+      "change_5obs": 17.8,
+      "score": -21.4,
       "verified": true,
-      "failed_sources": []
+      "failed_sources": [
+        "treasury:HTTPError:HTTP Error 404: Not Found"
+      ]
     },
     "vix": {
       "series": "VIXCLS",
       "source": "CBOE",
       "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "date": "2026-11-30",
-      "value": 21.96,
-      "change_5obs": -17.506,
-      "score": 70.0,
+      "date": "2026-12-01",
+      "value": 19.26,
+      "change_5obs": -26.935,
+      "score": 100,
       "verified": true,
       "failed_sources": []
     },
@@ -29,10 +31,10 @@
       "series": "DXY",
       "source": "YAHOO_FINANCE",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d",
-      "date": "2026-12-01",
-      "value": 104.21299743652344,
-      "change_5obs": -0.103,
-      "score": 0.8,
+      "date": "2026-12-02",
+      "value": 104.71499633789062,
+      "change_5obs": 0.872,
+      "score": -7.0,
       "verified": true,
       "failed_sources": []
     },
@@ -40,14 +42,14 @@
       "series": "SP500",
       "source": "YAHOO_FINANCE",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1mo&interval=1d",
-      "date": "2026-11-30",
-      "value": 7344.72998046875,
-      "change_5obs": 6.285,
-      "score": 50.3,
+      "date": "2026-12-02",
+      "value": 7411.89990234375,
+      "change_5obs": 2.927,
+      "score": 23.4,
       "verified": true,
       "failed_sources": []
     }
   },
   "method": "Four equally weighted five-observation risk impulses; experimental diagnostic.",
-  "score": 30
+  "score": 24
 }
