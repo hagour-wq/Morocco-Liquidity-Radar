@@ -1,20 +1,20 @@
 {
- "run_at": "2026-12-02T15:56:53.560979+00:00",
+ "run_at": "2026-12-03T20:25:46.434254+00:00",
  "source": "https://www.casablanca-bourse.com/market-data/editions-statistiques",
  "errors": [],
- "parsed": 1,
+ "parsed": 2,
  "corrections": [],
  "added": [
-  "2026-12-01"
+  "2026-12-02"
  ],
  "listing_pages": 4,
  "listing_complete": true,
- "pdfs_listed": 2550,
+ "pdfs_listed": 2552,
  "listed_range": [
   "2016-08-01",
-  "2026-12-01"
+  "2026-12-03"
  ],
- "remaining_before_run": 1,
+ "remaining_before_run": 2,
  "remaining_after_run": 0,
  "unparsed_format": [
   "2016-08-01",
@@ -23,10 +23,10 @@
   "…"
  ],
  "unparsed_count": 540,
- "sessions_official": 2010,
+ "sessions_official": 2012,
  "official_range": [
   "2018-10-03",
-  "2026-12-01"
+  "2026-12-03"
  ],
  "anomalies": [],
  "archive_gaps": [
@@ -83,5 +83,5 @@
   "2018-11-22",
   "2018-11-07"
  ],
- "market_history_sessions": 2011
+ "market_history_sessions": 2013
 }
