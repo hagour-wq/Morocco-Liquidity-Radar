@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T15:11:15.672562+00:00",
+  "checked_at": "2026-12-03T19:33:09.269682+00:00",
   "verified": true,
   "coverage": 1.0,
   "components": {
@@ -7,10 +7,10 @@
       "series": "DGS10",
       "source": "YAHOO_FINANCE",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=1mo&interval=1d",
-      "date": "2026-12-02",
-      "value": 5.081999778747559,
-      "change_5obs": 17.8,
-      "score": -21.4,
+      "date": "2026-12-03",
+      "value": 5.072000026702881,
+      "change_5obs": 22.4,
+      "score": -26.9,
       "verified": true,
       "failed_sources": [
         "treasury:HTTPError:HTTP Error 404: Not Found"
@@ -20,9 +20,9 @@
       "series": "VIXCLS",
       "source": "CBOE",
       "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "date": "2026-12-01",
-      "value": 19.26,
-      "change_5obs": -26.935,
+      "date": "2026-12-02",
+      "value": 18.38,
+      "change_5obs": -35.03,
       "score": 100,
       "verified": true,
       "failed_sources": []
@@ -31,10 +31,10 @@
       "series": "DXY",
       "source": "YAHOO_FINANCE",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d",
-      "date": "2026-12-02",
-      "value": 104.71499633789062,
-      "change_5obs": 0.872,
-      "score": -7.0,
+      "date": "2026-12-03",
+      "value": 105.00800323486328,
+      "change_5obs": 1.291,
+      "score": -10.3,
       "verified": true,
       "failed_sources": []
     },
@@ -42,14 +42,14 @@
       "series": "SP500",
       "source": "YAHOO_FINANCE",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1mo&interval=1d",
-      "date": "2026-12-02",
-      "value": 7411.89990234375,
-      "change_5obs": 2.927,
-      "score": 23.4,
+      "date": "2026-12-03",
+      "value": 7393.669921875,
+      "change_5obs": 2.936,
+      "score": 23.5,
       "verified": true,
       "failed_sources": []
     }
   },
   "method": "Four equally weighted five-observation risk impulses; experimental diagnostic.",
-  "score": 24
+  "score": 22
 }

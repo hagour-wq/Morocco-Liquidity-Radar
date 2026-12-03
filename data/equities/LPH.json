@@ -12,7 +12,7 @@
  "listing_verified_by": "Présence dans la liste officielle live-market/actions de la Bourse de Casablanca",
  "source": "Bourse de Casablanca",
  "source_endpoint": "https://www.casablanca-bourse.com/api/boursenova/stock-historical",
- "updated_at": "2026-12-02T15:11:16.648791+00:00",
+ "updated_at": "2026-12-03T19:33:10.103919+00:00",
  "corporate_actions_suspected": [],
  "fields": {
   "close": "dernier cours (MAD)",
@@ -22,10 +22,12 @@
   "trades": "nombre de transactions"
  },
  "rows": [
-{"date":"2026-11-25","open":305.0,"high":333.0,"low":300.0,"close":300.0,"adj_close":null,"volume":358274.0,"turnover_mad":109343283.65,"trades":2984.0,"market_cap_mad":5194717500.0,"collected_at":"2026-12-02T15:11:16.648791+00:00","traded":true,"incomplete_volume":false,"status":"validated"},
-{"date":"2026-11-26","open":305.0,"high":312.95,"low":303.0,"close":310.0,"adj_close":null,"volume":89933.0,"turnover_mad":27766801.55,"trades":857.0,"market_cap_mad":5367874750.0,"collected_at":"2026-12-02T15:11:16.648791+00:00","traded":true,"incomplete_volume":false,"status":"validated"},
-{"date":"2026-11-27","open":310.0,"high":310.0,"low":306.0,"close":306.0,"adj_close":null,"volume":46614.0,"turnover_mad":14327356.15,"trades":508.0,"market_cap_mad":5298611850.0,"collected_at":"2026-12-02T15:11:16.648791+00:00","traded":true,"incomplete_volume":false,"status":"validated"},
-{"date":"2026-11-30","open":305.1,"high":307.85,"low":305.1,"close":305.2,"adj_close":null,"volume":23529.0,"turnover_mad":7196681.9,"trades":420.0,"market_cap_mad":5284759270.0,"collected_at":"2026-12-02T15:11:16.648791+00:00","traded":true,"incomplete_volume":false,"status":"validated"},
-{"date":"2026-12-01","open":305.0,"high":306.0,"low":303.0,"close":303.35,"adj_close":null,"volume":42648.0,"turnover_mad":12974499.25,"trades":460.0,"market_cap_mad":5252725178.75,"collected_at":"2026-12-02T15:11:16.648791+00:00","traded":true,"incomplete_volume":false,"status":"validated"}
+{"date":"2026-11-25","open":305.0,"high":333.0,"low":300.0,"close":300.0,"adj_close":null,"volume":358274.0,"turnover_mad":109343283.65,"trades":2984.0,"market_cap_mad":5194717500.0,"collected_at":"2026-12-03T19:33:10.103919+00:00","traded":true,"incomplete_volume":false,"status":"validated"},
+{"date":"2026-11-26","open":305.0,"high":312.95,"low":303.0,"close":310.0,"adj_close":null,"volume":89933.0,"turnover_mad":27766801.55,"trades":857.0,"market_cap_mad":5367874750.0,"collected_at":"2026-12-03T19:33:10.103919+00:00","traded":true,"incomplete_volume":false,"status":"validated"},
+{"date":"2026-11-27","open":310.0,"high":310.0,"low":306.0,"close":306.0,"adj_close":null,"volume":46614.0,"turnover_mad":14327356.15,"trades":508.0,"market_cap_mad":5298611850.0,"collected_at":"2026-12-03T19:33:10.103919+00:00","traded":true,"incomplete_volume":false,"status":"validated"},
+{"date":"2026-11-30","open":305.1,"high":307.85,"low":305.1,"close":305.2,"adj_close":null,"volume":23529.0,"turnover_mad":7196681.9,"trades":420.0,"market_cap_mad":5284759270.0,"collected_at":"2026-12-03T19:33:10.103919+00:00","traded":true,"incomplete_volume":false,"status":"validated"},
+{"date":"2026-12-01","open":305.0,"high":306.0,"low":303.0,"close":303.35,"adj_close":null,"volume":42648.0,"turnover_mad":12974499.25,"trades":460.0,"market_cap_mad":5252725178.75,"collected_at":"2026-12-03T19:33:10.103919+00:00","traded":true,"incomplete_volume":false,"status":"validated"},
+{"date":"2026-12-02","open":303.0,"high":305.0,"low":300.5,"close":304.0,"adj_close":null,"volume":27065.0,"turnover_mad":8215516.15,"trades":371.0,"market_cap_mad":5263980400.0,"collected_at":"2026-12-03T19:33:10.103919+00:00","traded":true,"incomplete_volume":false,"status":"validated"},
+{"date":"2026-12-03","open":304.0,"high":310.0,"low":304.0,"close":310.0,"adj_close":null,"volume":77458.0,"turnover_mad":23897647.95,"trades":425.0,"market_cap_mad":5367874750.0,"collected_at":"2026-12-03T19:33:10.103919+00:00","traded":true,"incomplete_volume":false,"status":"validated"}
  ]
 }

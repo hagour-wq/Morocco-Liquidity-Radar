@@ -34440,5 +34440,23 @@
     "source_url": "https://www.casablanca-bourse.com/sites/default/files/editionstatistique/2026-12/fr/resume_seance_20261201.pdf",
     "quality": "official_session_summary",
     "control": "validated"
+  },
+  {
+    "date": "2026-12-03",
+    "masi": 16648.9628,
+    "masi_previous_close": 16597.1148,
+    "masi_high": 16693.4032,
+    "masi_low": 16554.6523,
+    "volume_mad": null,
+    "volume_mad_official": 205766965.93,
+    "breadth": 0.3333,
+    "advancers": 17,
+    "decliners": 34,
+    "instruments": 83,
+    "source": "Bourse de Casablanca (live-market, séance clôturée)",
+    "masi_source": "Bourse de Casablanca (live-market, séance clôturée)",
+    "source_url": "https://www.casablanca-bourse.com/live-market/indices/cours?symbol=MASI",
+    "quality": "official_session_close",
+    "collected_at": "2026-12-03T19:31:59.834173+00:00"
   }
 ]
