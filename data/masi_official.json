@@ -40796,8 +40796,8 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/editionstatistique/2026-12/fr/resume_seance_20261203.pdf",
    "collected_at": "2026-12-03T20:25:46.434254+00:00",
    "parser_version": 2,
-   "implied_daily_pct": 0.3124,
-   "status": "validated"
+   "status": "validated",
+   "implied_daily_pct": 0.3124
   },
   "2026-12-02": {
    "date": "2026-12-02",
@@ -40813,8 +40813,8 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/editionstatistique/2026-12/fr/resume_seance_20261202.pdf",
    "collected_at": "2026-12-03T20:25:46.434254+00:00",
    "parser_version": 2,
-   "implied_daily_pct": -0.5648,
-   "status": "validated"
+   "status": "validated",
+   "implied_daily_pct": -0.5648
   }
  },
  "listing": {
@@ -43372,6 +43372,6 @@
   "2026-12-02": "https://www.casablanca-bourse.com/sites/default/files/editionstatistique/2026-12/fr/resume_seance_20261202.pdf"
  },
  "listing_complete": true,
- "updated_at": "2026-12-03T20:25:46.434254+00:00",
+ "updated_at": "2026-12-05T02:15:45.004211+00:00",
  "source": "Bourse de Casablanca — Résumé de séance (PDF)"
 }
