@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-04",
-  "composite": 19,
+  "as_of": "2026-12-07",
+  "composite": -2,
   "regime": "CALIBRATION",
-  "conclusion": "Market Flow neutre (+18). Momentum 1 séance +0.52% et 5 séances +0.61%. Couverture 70%.",
+  "conclusion": "Market Flow négatif (-26). Momentum 1 séance -0.53% et 5 séances -0.62%. Couverture 70%.",
   "scores": {
     "liquidity": 20,
-    "market_flow": 18,
-    "global": 16
+    "market_flow": -26,
+    "global": -12
   },
   "sources": [
     {
@@ -36,8 +36,8 @@
     {
       "name": "Bourse de Casablanca",
       "dataset": "Cours, volumes et secteurs (81 actions) ; MASI (résumés de séance)",
-      "reference_date": "04/12/2026",
-      "status": "OFFICIEL · 66 titres échangés sur 83",
+      "reference_date": "07/12/2026",
+      "status": "OFFICIEL · 64 titres échangés sur 83",
       "freshness": "quotidienne",
       "official_page": "https://www.casablanca-bourse.com/"
     }
@@ -48,11 +48,11 @@
     "score_activation": "after source validation and sufficient history"
   },
   "market_flow_detail": {
-    "ret_1d_pct": 0.52,
-    "ret_5d_pct": 0.61,
-    "ret_20d_pct": -0.15,
+    "ret_1d_pct": -0.53,
+    "ret_5d_pct": -0.62,
+    "ret_20d_pct": -3.87,
     "volume_vs_available_avg": null,
-    "breadth": 0.6667,
+    "breadth": 0.2281,
     "coverage": 0.7,
     "components_used": [
       "momentum",
@@ -61,122 +61,122 @@
     "confidence": "medium"
   },
   "rotation": {
-    "reference_date": "2026-12-04",
+    "reference_date": "2026-12-07",
     "quality": "official_session",
     "source": "Bourse de Casablanca — cours officiels (stock-historical)",
-    "computed_at": "2026-12-05T01:10:43.252997+00:00",
+    "computed_at": "2026-12-08T06:17:05.855906+00:00",
     "min_turnover_mad": 100000,
     "sectors": [
       {
-        "name": "Pétrole et Gaz",
-        "change_pct": 4.91
-      },
-      {
-        "name": "Assurances",
-        "change_pct": 3.9
-      },
-      {
-        "name": "Services de transport",
-        "change_pct": 2.32
-      },
-      {
-        "name": "Bâtiment et Matériaux de Construction",
-        "change_pct": -0.65
-      },
-      {
         "name": "Sociétés de Portefeuilles / Holdings",
-        "change_pct": -1.04
+        "change_pct": 1.25
       },
       {
         "name": "Mines",
-        "change_pct": -1.47
+        "change_pct": 0.91
+      },
+      {
+        "name": "Chimie",
+        "change_pct": 0.79
+      },
+      {
+        "name": "Agroalimentaire et Production",
+        "change_pct": -1.32
+      },
+      {
+        "name": "Industrie Pharmaceutique",
+        "change_pct": -2.02
+      },
+      {
+        "name": "Boissons",
+        "change_pct": -3.72
       }
     ],
     "leaders": [
       {
-        "ticker": "SAH",
-        "name": "SANLAM MAROC",
-        "change_pct": 9.98
+        "ticker": "CMT",
+        "name": "COMPAGNIE MINIERE DE TOUISSIT",
+        "change_pct": 2.8
       },
       {
-        "ticker": "GAZ",
-        "name": "AFRIQUIA GAZ",
-        "change_pct": 9.54
+        "ticker": "NRJ",
+        "name": "JET ENERGY",
+        "change_pct": 1.46
       },
       {
-        "ticker": "JET",
-        "name": "JET CONTRACTORS",
-        "change_pct": 3.62
+        "ticker": "SNP",
+        "name": "SOCIETE NATIONALE D'ELECTROLYSE ET DE PETROCHIMIE",
+        "change_pct": 1.22
       },
       {
-        "ticker": "LPH",
-        "name": "LAPROPHAN",
-        "change_pct": 3.23
+        "ticker": "MNG",
+        "name": "MANAGEM",
+        "change_pct": 0.99
       },
       {
-        "ticker": "DYT",
-        "name": "DISTY TECHNOLOGIES",
-        "change_pct": 3.21
+        "ticker": "IAM",
+        "name": "ITISSALAT AL-MAGHRIB",
+        "change_pct": 0.11
       }
     ],
     "laggards": [
       {
-        "ticker": "SMI",
-        "name": "SOCIETE METALLURGIQUE D'IMITER",
-        "change_pct": -3.72
-      },
-      {
-        "ticker": "LHM",
-        "name": "HOLCIM MAROC",
-        "change_pct": -2.31
+        "ticker": "SOT",
+        "name": "SOCIETE DE THERAPEUTIQUE MAROCAINE",
+        "change_pct": -3.17
       },
       {
         "ticker": "SBM",
         "name": "SOCIETE DES BOISSONS DU MAROC",
-        "change_pct": -1.66
+        "change_pct": -2.86
       },
       {
-        "ticker": "MNG",
-        "name": "MANAGEM",
-        "change_pct": -1.55
+        "ticker": "SMI",
+        "name": "SOCIETE METALLURGIQUE D'IMITER",
+        "change_pct": -2.78
       },
       {
-        "ticker": "GTM",
-        "name": "SOCIETE GENERALE DES TRAVAUX DU MAROC",
-        "change_pct": -1.36
+        "ticker": "CDM",
+        "name": "CREDIT DU MAROC",
+        "change_pct": -2.41
+      },
+      {
+        "ticker": "CSR",
+        "name": "COSUMAR",
+        "change_pct": -2.18
       }
     ],
     "active": [
       {
-        "ticker": "ADI",
-        "name": "ALLIANCES DEVELOPPEMENT IMMOBILIER",
-        "volume_mad": 36055238.3
-      },
-      {
-        "ticker": "MSA",
-        "name": "SOCIETE D'EXPLOITATION DES PORTS - MARSA MAROC",
-        "volume_mad": 28441691.3
+        "ticker": "IAM",
+        "name": "ITISSALAT AL-MAGHRIB",
+        "volume_mad": 14684776.91
       },
       {
         "ticker": "MNG",
         "name": "MANAGEM",
-        "volume_mad": 27823653.0
+        "volume_mad": 7655008.0
       },
       {
         "ticker": "LPH",
         "name": "LAPROPHAN",
-        "volume_mad": 24336804.8
+        "volume_mad": 7134844.85
       },
       {
-        "ticker": "CFG",
-        "name": "CFG BANK",
-        "volume_mad": 17093083.2
+        "ticker": "ATW",
+        "name": "ATTIJARIWAFA BANK",
+        "volume_mad": 6983999.8
+      },
+      {
+        "ticker": "SMI",
+        "name": "SOCIETE METALLURGIQUE D'IMITER",
+        "volume_mad": 3041479.0
       }
     ],
     "breadth": {
-      "advancers": 40,
-      "decliners": 20,
-      "traded": 66,
+      "advancers": 13,
+      "decliners": 44,
+      "traded": 64,
       "listed": 83
     }
   },
@@ -208,7 +208,7 @@
         "source": "AMMC",
         "source_url": "https://www.ammc.ma/fr/donnees-statistiques",
         "note": "Score derived from official AMMC NAV and category performance; adjusted flows are estimates, not official subscriptions/redemptions.",
-        "age_days": 14
+        "age_days": 17
       },
       "bank_liquidity": {
         "weight": 30,
@@ -222,7 +222,7 @@
         "source": "Bank Al-Maghrib",
         "source_url": "https://www.bkam.ma/Marches/Principaux-indicateurs/Marche-monetaire/Marche-monetaire",
         "note": "Source officielle identifiée mais composante non activée: le niveau/variation des injections doit être extrait de façon comparable à la période précédente avant scoring.",
-        "age_days": 65
+        "age_days": 68
       },
       "money_market": {
         "weight": 20,
@@ -237,7 +237,7 @@
         "source": "Bank Al-Maghrib",
         "source_url": "https://www.bkam.ma/Marches/Principaux-indicateurs/Marche-monetaire/Marche-monetaire",
         "note": "Taux interbancaire moyen pondéré à 2,25 %, aligné sur le taux directeur. Score neutre: absence de tension/détente mesurable via le spread.",
-        "age_days": 65
+        "age_days": 68
       },
       "policy_rate": {
         "weight": 10,
@@ -252,7 +252,7 @@
         "source": "Bank Al-Maghrib",
         "source_url": "https://www.bkam.ma/Politique-monetaire/Decision-du-conseil/Decision-du-conseil-de-bank-al-maghrib-du-22-septembre-2026",
         "note": "Taux directeur maintenu à 2,25 %. Score 0 = impulsion neutre par absence de variation; le niveau absolu est conservé séparément.",
-        "age_days": 73
+        "age_days": 76
       }
     },
     "rule": "Chaque composante exige une valeur numérique officielle, une date de référence et verified=true. Le score est repondéré sur les seules composantes vérifiées; la couverture reste affichée séparément.",
@@ -274,15 +274,15 @@
     "status": "experimental",
     "method": "momentum_direction_5d",
     "source_file": "data/backtest.json",
-    "computed_at": "2026-12-05T02:15:57.557569+00:00",
-    "history_sessions": 2014,
-    "observations": 2009,
-    "usable_5d": 1928,
+    "computed_at": "2026-12-08T06:17:06.016552+00:00",
+    "history_sessions": 2015,
+    "observations": 2010,
+    "usable_5d": 1929,
     "directional_accuracy_5d_pct": 54.3,
     "warning": "Diagnostic sur le MASI, sans coûts de transaction ; ne constitue pas une prévision."
   },
   "data_quality": {
-    "market_history_sessions": 2014,
+    "market_history_sessions": 2015,
     "market_flow_coverage": 0.7,
     "liquidity_coverage": 0.7,
     "composite_status": "CALIBRATION",
@@ -290,16 +290,16 @@
     "missing_priority": [
       "liquidité : opcvm estimée (pas de donnée officielle directe)",
       "liquidité : composante bank_liquidity non vérifiée",
-      "liquidité : money_market ancienne de 65 jours",
-      "liquidité : policy_rate ancienne de 73 jours"
+      "liquidité : money_market ancienne de 68 jours",
+      "liquidité : policy_rate ancienne de 76 jours"
     ],
     "history": {
-      "sessions": 2014,
+      "sessions": 2015,
       "blocks": 1,
       "first_date": "2018-10-03",
-      "last_date": "2026-12-04",
+      "last_date": "2026-12-07",
       "largest_gap_days": 7,
-      "latest_contiguous_sessions": 2014
+      "latest_contiguous_sessions": 2015
     }
   },
   "methodology": {
@@ -314,17 +314,17 @@
     "market_flow": 24.5,
     "global": 15.0
   },
-  "retrieved_at": "2026-12-05T02:15:57.454446+00:00",
+  "retrieved_at": "2026-12-08T06:17:05.580888+00:00",
   "market_data_status": "STALE_OR_CURRENT_BY_AS_OF",
   "market_snapshot": {
-    "masi": 16735.8768,
-    "drawdown_from_sample_peak_pct": -17.29,
+    "masi": 16647.1387,
+    "drawdown_from_sample_peak_pct": -17.72,
     "sample_peak": 20233.5,
     "sample_low": 8987.89,
-    "sessions": 2014
+    "sessions": 2015
   },
   "global_detail": {
-    "checked_at": "2026-12-05T00:59:45.682393+00:00",
+    "checked_at": "2026-12-08T06:07:03.523761+00:00",
     "verified": true,
     "coverage": 1.0,
     "components": {
@@ -332,10 +332,10 @@
         "series": "DGS10",
         "source": "US_TREASURY",
         "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-        "date": "2026-12-03",
-        "value": 5.08,
-        "change_5obs": 23.0,
-        "score": -27.6,
+        "date": "2026-12-07",
+        "value": 5.01,
+        "change_5obs": 8.0,
+        "score": -9.6,
         "verified": true,
         "failed_sources": []
       },
@@ -343,10 +343,10 @@
         "series": "VIXCLS",
         "source": "CBOE",
         "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-        "date": "2026-12-03",
-        "value": 18.46,
-        "change_5obs": -31.119,
-        "score": 100,
+        "date": "2026-12-07",
+        "value": 23.26,
+        "change_5obs": 6.453,
+        "score": -25.8,
         "verified": true,
         "failed_sources": []
       },
@@ -354,10 +354,10 @@
         "series": "DXY",
         "source": "YAHOO_FINANCE",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d",
-        "date": "2026-12-04",
-        "value": 104.94499969482422,
-        "change_5obs": 0.899,
-        "score": -7.2,
+        "date": "2026-12-08",
+        "value": 104.7239990234375,
+        "change_5obs": 0.004,
+        "score": -0.0,
         "verified": true,
         "failed_sources": []
       },
@@ -365,16 +365,16 @@
         "series": "SP500",
         "source": "YAHOO_FINANCE",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1mo&interval=1d",
-        "date": "2026-12-04",
-        "value": 7297.06982421875,
-        "change_5obs": -0.006,
-        "score": -0.0,
+        "date": "2026-12-07",
+        "value": 7222.5400390625,
+        "change_5obs": -1.664,
+        "score": -13.3,
         "verified": true,
         "failed_sources": []
       }
     },
     "method": "Four equally weighted five-observation risk impulses; experimental diagnostic.",
-    "score": 16,
+    "score": -12,
     "fresh_for_scoring": true
   }
 }

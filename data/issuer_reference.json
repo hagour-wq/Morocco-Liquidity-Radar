@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T01:01:27.109544+00:00",
+ "generated_at": "2026-12-08T06:08:19.570958+00:00",
  "source": "Bourse de Casablanca — Bulletin de la cote",
  "source_url": "https://www.casablanca-bourse.com/sites/default/files/bulletins/2026-12/fr/BCFR_20261203.pdf",
  "bulletin_date": "2026-12-03",
@@ -10,9 +10,20 @@
   "shares": "nombre de titres composant le capital"
  },
  "parsed_equities": 83,
- "matched": 83,
- "unmatched": [],
- "listed_without_bulletin_line": [],
+ "matched": 82,
+ "unmatched": [
+  {
+   "isin": "MA0000011660",
+   "name": "PROMOPHARM",
+   "candidates": [
+    "AFM",
+    "PRO"
+   ]
+  }
+ ],
+ "listed_without_bulletin_line": [
+  "PRO"
+ ],
  "issuers": {
   "GAZ": {
    "isin": "MA0000010951",
@@ -928,21 +939,6 @@
    "reference_date": "2026-09-18",
    "price_check": "ok",
    "match_method": "nombre de titres"
-  },
-  "PRO": {
-   "isin": "MA0000011660",
-   "name_bulletin": "PROMOPHARM",
-   "shares": 1000000,
-   "nominal_mad": 100.0,
-   "sector_code": "PHA",
-   "quotation_cycle": "F",
-   "last_dividend_mad": null,
-   "dividend_fiscal_year": 2025,
-   "dividend_ex_date": "2026-09-11",
-   "reference_price_mad": 1422.0,
-   "reference_date": "2026-12-03",
-   "price_check": "ok",
-   "match_method": "nombre de titres + cours"
   },
   "SRM": {
    "isin": "MA0000011595",
