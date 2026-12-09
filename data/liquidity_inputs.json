@@ -4,18 +4,18 @@
   "components": {
     "opcvm": {
       "weight": 40,
-      "score": 35,
+      "score": 23,
       "verified": true,
-      "reference_date": "2026-11-20",
+      "reference_date": "2026-11-27",
       "raw": {
         "equity_flow": null,
         "bond_flow": null,
         "money_market_flow": null,
         "estimated_adjusted_flow_signal": {
-          "score": 35,
+          "score": 23,
           "weeks": 15,
-          "recent_3w_avg_pct": 0.413,
-          "full_avg_pct": 0.5255,
+          "recent_3w_avg_pct": 0.3045,
+          "full_avg_pct": 0.3078,
           "persistence": -0.0667,
           "estimated": true,
           "method": "Actions adjusted flow + 25% Diversifies; 55% recent 3w + 25% full-period mean + 20% sign persistence"
@@ -70,10 +70,11 @@
   "note": "null means unavailable. verified must remain false until the official value and reference date are validated.",
   "discovery": {
     "ammc": {
-      "count": 10,
+      "count": 11,
       "candidates": [
         "https://www.ammc.ma/fr/espace-epargnants/opcvm",
         "https://www.ammc.ma/fr/espace-epargnants/reseaux-de-commercialisation-des-opcvm",
+        "https://www.ammc.ma/sites/default/files/STAT_OPCVM_HEBDO_AMMC%2027-11-2026.xls",
         "https://www.ammc.ma/sites/default/files/STAT_OPCVM_HEBDO_AMMC%2020-11-2026.xls",
         "https://www.ammc.ma/sites/default/files/STAT_OPCVM_HEBDO_AMMC_13112026.xlsx",
         "https://www.ammc.ma/sites/default/files/STAT-OPCVM-HEBDO-AMMC-09112026.xlsx",
@@ -81,7 +82,7 @@
         "https://www.ammc.ma/sites/default/files/STAT_OPCVM_HEBDO_AMMC_23102026_0.xls",
         "https://www.ammc.ma/sites/default/files/STAT_OPCVM_HEBDO_AMMC%2016_10_2026.xlsx",
         "https://www.ammc.ma/sites/default/files/STAT_OPCVM_HEBDO_AMMC_09102026.xlsx",
-        "https://www.ammc.ma/sites/default/files/STAT_OPCVM_HEBDO_AMMC_02102026.xls"
+        "https://www.ammc.ma/fr/actualites/liste-des-autorisations-accordees-aux-opcvm-au-titre-du-mois-de-novembre-2026"
       ],
       "status": "FOUND"
     },
@@ -96,7 +97,7 @@
     "bam": "discovery_only_until_parser_validates_schema",
     "safety": "preserve_last_verified_value_on_failure"
   },
-  "collector_checked_at": "2026-12-08T06:06:30.958100+00:00",
+  "collector_checked_at": "2026-12-09T03:46:04.256597+00:00",
   "data_endpoints": {
     "ammc_statistics_page": "https://www.ammc.ma/fr/donnees-statistiques",
     "bam_money_market_page": "https://www.bkam.ma/Marches/Principaux-indicateurs/Marche-monetaire/Marche-monetaire"
@@ -124,6 +125,471 @@
     }
   },
   "ammc_workbook_inspection": [
+    {
+      "url": "https://www.ammc.ma/sites/default/files/STAT_OPCVM_HEBDO_AMMC%2027-11-2026.xls",
+      "bytes": 68096,
+      "sheets": [
+        "Français "
+      ],
+      "samples": {
+        "Français ": {
+          "first_nonempty_row": 19,
+          "rows": [
+            {
+              "row": 19,
+              "values": [
+                "",
+                "Actif net par catégorie OPCVM",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 20,
+              "values": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "Variation (%)",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 22,
+              "values": [
+                "",
+                "Catégorie",
+                "Nombre OPCVM",
+                "Montant",
+                "Structure",
+                "Variation Hebdomadaire",
+                "Variation Mensuelle",
+                "Variation Annuelle",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 23,
+              "values": [
+                "",
+                "Actions",
+                "121.0",
+                "68542849844.1673",
+                "8.404392227226836",
+                "-2.15549339813535",
+                "2.17556317108",
+                "-11.2286085109323",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 24,
+              "values": [
+                "",
+                "Diversifiés",
+                "144.0",
+                "104310098699.213",
+                "12.789999025748564",
+                "-1.12935729039675",
+                "-0.562192834307964",
+                "1.52286177380094",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 25,
+              "values": [
+                "",
+                "Monétaire",
+                "73.0",
+                "144932937636.478",
+                "17.770974759737395",
+                "-3.28371923664759",
+                "0.941547486030659",
+                "31.6372706146615",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 26,
+              "values": [
+                "",
+                "Obligations CT",
+                "74.0",
+                "142622173945.263",
+                "17.487640109229602",
+                "-0.852744317566413",
+                "-0.138273360191785",
+                "25.9734564255307",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 27,
+              "values": [
+                "",
+                "Obligations MLT",
+                "219.0",
+                "342962938959.772",
+                "42.052454267272616",
+                "-0.275535500427624",
+                "-0.939946920603755",
+                "-8.04807607109851",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 28,
+              "values": [
+                "",
+                "Contractuel",
+                "6.0",
+                "12188865221.73",
+                "1.4945396107853883",
+                "-11.0417547548089",
+                "-8.32389316904042",
+                "38.4935186005309",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 29,
+              "values": [
+                "",
+                "Total",
+                "637.0",
+                "815559864306.6233",
+                "100.00000000000041",
+                "-1.3677403484745614",
+                "-0.2857160841799614",
+                "3.8855354837553877",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 31,
+              "values": [
+                "",
+                "Indices De Performance",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 32,
+              "values": [
+                "",
+                "",
+                "",
+                "Variation (%)",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 34,
+              "values": [
+                "",
+                "Catégorie",
+                "Indices",
+                "Variation Hebdomadaire",
+                "Variation Mensuelle",
+                "Variation Annuelle",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 35,
+              "values": [
+                "",
+                "Actions1",
+                "903.5945865468448",
+                "-1.9234276870935947",
+                "1.048465537218569",
+                "-10.670034031607162",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 36,
+              "values": [
+                "",
+                "Diversifiés1",
+                "653.0815447624161",
+                "-0.9597787427622567",
+                "0.050790212055324246",
+                "-6.166254919714229",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 37,
+              "values": [
+                "",
+                "Monétaire2",
+                "180.496769085952",
+                "0.046777186005896",
+                "0.19213078789649354",
+                "2.2323115388429917",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 38,
+              "values": [
+                "",
+                "Obligations CT2",
+                "195.14695054752926",
+                "0.035885013670847704",
+                "0.22110074353793768",
+                "2.472244011718797",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 39,
+              "values": [
+                "",
+                "Obligations MLT2",
+                "238.30058781110841",
+                "-0.24819180163412935",
+                "-0.008441346719249189",
+                "-1.8845576921259821",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 40,
+              "values": [
+                "",
+                "1  les indices tiennent compte des opérations sur titres et ont pour base 100 au 31/12/1996 ",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 41,
+              "values": [
+                "",
+                "2 les indices tiennent compte des opérations sur titres et ont pour base 100 au 31/12/2004",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 43,
+              "values": [
+                "",
+                "Actif Total Par Catégorie De Valeurs",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 44,
+              "values": [
+                "",
+                "",
+                "",
+                "",
+                "Variation  (%)",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 46,
+              "values": [
+                "",
+                "Catégorie",
+                "Montant",
+                "Structure",
+                "Variation Hebdomadaire",
+                "Variation Mensuelle",
+                "Variation Annuelle",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 47,
+              "values": [
+                "",
+                "Valeurs cotées (VC)",
+                "106399373435.04",
+                "12.578637316846",
+                "-1.96408881793904",
+                "0.700407061969032",
+                "-11.8407149951448",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 48,
+              "values": [
+                "",
+                "VC Actions",
+                "103737470014.83",
+                "12.2639445079101",
+                "-2.0578420826693",
+                "0.685616643675835",
+                "-11.7790372348689",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 49,
+              "values": [
+                "",
+                "VC Obligations privées",
+                "2661903420.21",
+                "0.314692808935911",
+                "1.83479746368768",
+                "1.28021075413504",
+                "-14.1789805318071",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 50,
+              "values": [
+                "",
+                "VC Obligations émises ou garanties par l'état",
+                "0.0",
+                "0.0",
+                "0.0",
+                "0.0",
+                "0.0",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 51,
+              "values": [
+                "",
+                "Valeurs non cotées (VNC)",
+                "662591413800.269",
+                "78.3322007862979",
+                "0.251356609833275",
+                "0.258119895334903",
+                "2.14502978995345",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 52,
+              "values": [
+                "",
+                "VNC Actions",
+                "387651684.93",
+                "0.0458285588775179",
+                "0.0",
+                "0.0",
+                "-44.736954801589",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "row": 53,
+              "values": [
+                "",
+                "VNC Obligations privées",
+                "160020794653.528",
+                "18.9178138377772",
+                "2.34315998740017",
+                "2.64813288914145",
+                "12.0741864737698",
+                "",
+                "",
+                ""
+              ]
+            }
+          ]
+        }
+      },
+      "status": "SCHEMA_READ"
+    },
     {
       "url": "https://www.ammc.ma/sites/default/files/STAT_OPCVM_HEBDO_AMMC%2020-11-2026.xls",
       "bytes": 68096,
@@ -3732,471 +4198,6 @@
                 null,
                 null,
                 null
-              ]
-            }
-          ]
-        }
-      },
-      "status": "SCHEMA_READ"
-    },
-    {
-      "url": "https://www.ammc.ma/sites/default/files/STAT_OPCVM_HEBDO_AMMC_02102026.xls",
-      "bytes": 66048,
-      "sheets": [
-        "Français "
-      ],
-      "samples": {
-        "Français ": {
-          "first_nonempty_row": 19,
-          "rows": [
-            {
-              "row": 19,
-              "values": [
-                "",
-                "Actif net par catégorie OPCVM",
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 20,
-              "values": [
-                "",
-                "",
-                "",
-                "",
-                "",
-                "Variation (%)",
-                "",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 22,
-              "values": [
-                "",
-                "Catégorie",
-                "Nombre OPCVM",
-                "Montant",
-                "Structure",
-                "Variation Hebdomadaire",
-                "Variation Mensuelle",
-                "Variation Annuelle",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 23,
-              "values": [
-                "",
-                "Actions",
-                "119.0",
-                "71601385920.9857",
-                "9.04092362645365",
-                "-2.84620667829348",
-                "-2.84620667829348",
-                "-7.26742942258157",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 24,
-              "values": [
-                "",
-                "Diversifiés",
-                "140.0",
-                "106836099096.385",
-                "13.4899206217118",
-                "-2.36694470255764",
-                "-2.36694470255764",
-                "3.98136571887055",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 25,
-              "values": [
-                "",
-                "Monétaire",
-                "71.0",
-                "124129881260.769",
-                "15.6735622055948",
-                "-12.3752148961835",
-                "-12.3752148961835",
-                "12.7426176365376",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 26,
-              "values": [
-                "",
-                "Obligations CT",
-                "73.0",
-                "122388734920.945",
-                "15.4537121164053",
-                "-3.0222417250558",
-                "-3.0222417250558",
-                "8.10192790538132",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 27,
-              "values": [
-                "",
-                "Obligations MLT",
-                "218.0",
-                "352843130903.973",
-                "44.5525984949774",
-                "-0.414938376881523",
-                "-0.414938376881523",
-                "-5.39909405335743",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 28,
-              "values": [
-                "",
-                "Contractuel",
-                "6.0",
-                "14170580709.88",
-                "1.7892829348569",
-                "-4.8217590031832",
-                "-4.8217590031832",
-                "61.0103604743561",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 29,
-              "values": [
-                "",
-                "TOTAL",
-                "627.0",
-                "791969812812.9377",
-                "99.99999999999984",
-                "-3.440752066349479",
-                "-3.440752066349479",
-                "0.8806486093940533",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 31,
-              "values": [
-                "",
-                "Indices De Performance",
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 32,
-              "values": [
-                "",
-                "",
-                "",
-                "Variation (%)",
-                "",
-                "",
-                "",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 34,
-              "values": [
-                "",
-                "Catégorie",
-                "Indices",
-                "Variation Hebdomadaire",
-                "Variation Mensuelle",
-                "Variation Annuelle",
-                "",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 35,
-              "values": [
-                "",
-                "Actions1",
-                "939.8655790418406",
-                "-2.8036228575799025",
-                "-2.8036228575799025",
-                "-7.084259422664396",
-                "",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 36,
-              "values": [
-                "",
-                "Diversifiés1",
-                "671.2423625162238",
-                "-1.173331091644616",
-                "-1.173331091644616",
-                "-3.5569367461617194",
-                "",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 37,
-              "values": [
-                "",
-                "Monétaire2",
-                "179.82474094781142",
-                "0.049885936662103184",
-                "0.049885936662103184",
-                "1.8516787423160923",
-                "",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 38,
-              "values": [
-                "",
-                "Obligations CT2",
-                "194.36883991392105",
-                "0.06402397583196227",
-                "0.06402397583196227",
-                "2.063655804260267",
-                "",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 39,
-              "values": [
-                "",
-                "Obligations MLT2",
-                "240.86014264514236",
-                "0.027227135001609015",
-                "0.027227135001609015",
-                "-0.8307128109225829",
-                "",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 40,
-              "values": [
-                "",
-                "1  les indices tiennent compte des opérations sur titres et ont pour base 100 au 31/12/1996 ",
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 41,
-              "values": [
-                "",
-                "2 les indices tiennent compte des opérations sur titres et ont pour base 100 au 31/12/2004",
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 43,
-              "values": [
-                "",
-                "Actif Total Par Catégorie De Valeurs",
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 44,
-              "values": [
-                "",
-                "",
-                "",
-                "",
-                "Variation  (%)",
-                "",
-                "",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 46,
-              "values": [
-                "",
-                "Catégorie",
-                "Montant",
-                "Structure",
-                "Variation Hebdomadaire",
-                "Variation Mensuelle",
-                "Variation Annuelle",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 47,
-              "values": [
-                "",
-                "Valeurs cotées (VC)",
-                "111364045275.129",
-                "13.2084464638878",
-                "-3.05847150392263",
-                "-3.05847150392263",
-                "-7.72713889431205",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 48,
-              "values": [
-                "",
-                "VC Actions",
-                "108598983043.429",
-                "12.8804934305143",
-                "-3.12694865096378",
-                "-3.12694865096378",
-                "-7.6446838540038",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 49,
-              "values": [
-                "",
-                "VC Obligations privées",
-                "2765062231.7",
-                "0.327953033373548",
-                "-0.290247927499743",
-                "-0.290247927499743",
-                "-10.853091883112",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 50,
-              "values": [
-                "",
-                "VC Obligations émises ou garanties par l'état",
-                "0.0",
-                "0.0",
-                "0.0",
-                "0.0",
-                "0.0",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 51,
-              "values": [
-                "",
-                "Valeurs non cotées (VNC)",
-                "659682989764.849",
-                "78.2423755523584",
-                "0.136097571099906",
-                "0.136097571099906",
-                "1.69666741526482",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 52,
-              "values": [
-                "",
-                "VNC Actions",
-                "387651684.93",
-                "0.0459778244799207",
-                "-44.7054526079076",
-                "-44.7054526079076",
-                "-44.736954801589",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "row": 53,
-              "values": [
-                "",
-                "VNC Obligations privées",
-                "155692397109.433",
-                "18.4660559606448",
-                "-0.013775229815023",
-                "-0.013775229815023",
-                "9.0426952570201",
-                "",
-                "",
-                ""
               ]
             }
           ]
@@ -8217,6 +8218,56 @@
     "current": {
       "nav": {
         "Actions": {
+          "amount": 68542849844.1673,
+          "weekly_pct": -2.15549339813535
+        },
+        "Diversifiés": {
+          "amount": 104310098699.213,
+          "weekly_pct": -1.12935729039675
+        },
+        "Monétaire": {
+          "amount": 144932937636.478,
+          "weekly_pct": -3.28371923664759
+        },
+        "Obligations CT": {
+          "amount": 142622173945.263,
+          "weekly_pct": -0.852744317566413
+        },
+        "Obligations MLT": {
+          "amount": 342962938959.772,
+          "weekly_pct": -0.275535500427624
+        },
+        "Contractuel": {
+          "amount": 12188865221.73,
+          "weekly_pct": -11.0417547548089
+        }
+      },
+      "performance": {
+        "Actions": {
+          "index": 903.5945865468448,
+          "weekly_pct": -1.9234276870935947
+        },
+        "Diversifiés": {
+          "index": 653.0815447624161,
+          "weekly_pct": -0.9597787427622567
+        },
+        "Monétaire": {
+          "index": 180.496769085952,
+          "weekly_pct": 0.046777186005896
+        },
+        "Obligations CT": {
+          "index": 195.14695054752926,
+          "weekly_pct": 0.035885013670847704
+        },
+        "Obligations MLT": {
+          "index": 238.30058781110841,
+          "weekly_pct": -0.24819180163412935
+        }
+      }
+    },
+    "previous": {
+      "nav": {
+        "Actions": {
           "amount": 70052834057.4831,
           "weekly_pct": -1.80021033391235
         },
@@ -8264,84 +8315,34 @@
         }
       }
     },
-    "previous": {
-      "nav": {
-        "Actions": {
-          "amount": 71337051021.8874,
-          "weekly_pct": 0.858960794022455
-        },
-        "Diversifiés": {
-          "amount": 106263884289.219,
-          "weekly_pct": -0.513139674132001
-        },
-        "Monétaire": {
-          "amount": 151689133967.821,
-          "weekly_pct": 0.0937612569338131
-        },
-        "Obligations CT": {
-          "amount": 146539070145.668,
-          "weekly_pct": 2.49434996047501
-        },
-        "Obligations MLT": {
-          "amount": 344733615531.446,
-          "weekly_pct": -0.167205628776723
-        },
-        "Contractuel": {
-          "amount": 15861420052.26,
-          "weekly_pct": 2.19395260726066
-        }
-      },
-      "performance": {
-        "Actions": {
-          "index": 940.0252217914606,
-          "weekly_pct": -0.21769686023743554
-        },
-        "Diversifiés": {
-          "index": 664.9931716419372,
-          "weekly_pct": -0.07593524474423805
-        },
-        "Monétaire": {
-          "index": 180.32802367893265,
-          "weekly_pct": 0.03852486779942162
-        },
-        "Obligations CT": {
-          "index": 194.97865827136985,
-          "weekly_pct": 0.052688426050389765
-        },
-        "Obligations MLT": {
-          "index": 238.61031409925988,
-          "weekly_pct": 0.05545928687240967
-        }
-      }
-    },
     "flows": {
       "Actions": {
-        "estimated_flow_mad": 135640586.23,
-        "estimated_flow_pct_opening_nav": 0.1901,
+        "estimated_flow_mad": -162568607.46,
+        "estimated_flow_pct_opening_nav": -0.2321,
         "method": "A1 - A0*(1 + category_performance)",
         "estimated": true
       },
       "Diversifiés": {
-        "estimated_flow_mad": 129810072.1,
-        "estimated_flow_pct_opening_nav": 0.1222,
+        "estimated_flow_mad": -178908061.65,
+        "estimated_flow_pct_opening_nav": -0.1696,
         "method": "A1 - A0*(1 + category_performance)",
         "estimated": true
       },
       "Monétaire": {
-        "estimated_flow_mad": -1906378052.92,
-        "estimated_flow_pct_opening_nav": -1.2568,
+        "estimated_flow_mad": -4990872545.07,
+        "estimated_flow_pct_opening_nav": -3.3305,
         "method": "A1 - A0*(1 + category_performance)",
         "estimated": true
       },
       "Obligations CT": {
-        "estimated_flow_mad": -2764103873.85,
-        "estimated_flow_pct_opening_nav": -1.8863,
+        "estimated_flow_mad": -1278282955.79,
+        "estimated_flow_pct_opening_nav": -0.8886,
         "method": "A1 - A0*(1 + category_performance)",
         "estimated": true
       },
       "Obligations MLT": {
-        "estimated_flow_mad": -1232218149.76,
-        "estimated_flow_pct_opening_nav": -0.3574,
+        "estimated_flow_mad": -94037860.69,
+        "estimated_flow_pct_opening_nav": -0.0273,
         "method": "A1 - A0*(1 + category_performance)",
         "estimated": true
       }
@@ -8350,6 +8351,42 @@
     "warning": "Not official subscriptions/redemptions; valuation-adjusted estimate."
   },
   "opcvm_flow_series": [
+    {
+      "current_url": "https://www.ammc.ma/sites/default/files/STAT_OPCVM_HEBDO_AMMC%2027-11-2026.xls",
+      "previous_url": "https://www.ammc.ma/sites/default/files/STAT_OPCVM_HEBDO_AMMC%2020-11-2026.xls",
+      "flows": {
+        "Actions": {
+          "estimated_flow_mad": -162568607.46,
+          "estimated_flow_pct_opening_nav": -0.2321,
+          "method": "A1 - A0*(1 + category_performance)",
+          "estimated": true
+        },
+        "Diversifiés": {
+          "estimated_flow_mad": -178908061.65,
+          "estimated_flow_pct_opening_nav": -0.1696,
+          "method": "A1 - A0*(1 + category_performance)",
+          "estimated": true
+        },
+        "Monétaire": {
+          "estimated_flow_mad": -4990872545.07,
+          "estimated_flow_pct_opening_nav": -3.3305,
+          "method": "A1 - A0*(1 + category_performance)",
+          "estimated": true
+        },
+        "Obligations CT": {
+          "estimated_flow_mad": -1278282955.79,
+          "estimated_flow_pct_opening_nav": -0.8886,
+          "method": "A1 - A0*(1 + category_performance)",
+          "estimated": true
+        },
+        "Obligations MLT": {
+          "estimated_flow_mad": -94037860.69,
+          "estimated_flow_pct_opening_nav": -0.0273,
+          "method": "A1 - A0*(1 + category_performance)",
+          "estimated": true
+        }
+      }
+    },
     {
       "current_url": "https://www.ammc.ma/sites/default/files/STAT_OPCVM_HEBDO_AMMC%2020-11-2026.xls",
       "previous_url": "https://www.ammc.ma/sites/default/files/STAT_OPCVM_HEBDO_AMMC_13112026.xlsx",
@@ -8532,71 +8569,35 @@
     },
     {
       "current_url": "https://www.ammc.ma/sites/default/files/STAT_OPCVM_HEBDO_AMMC_09102026.xlsx",
-      "previous_url": "https://www.ammc.ma/sites/default/files/STAT_OPCVM_HEBDO_AMMC_02102026.xls",
-      "flows": {
-        "Actions": {
-          "estimated_flow_mad": -435355823.82,
-          "estimated_flow_pct_opening_nav": -0.608,
-          "method": "A1 - A0*(1 + category_performance)",
-          "estimated": true
-        },
-        "Diversifiés": {
-          "estimated_flow_mad": 996609185.73,
-          "estimated_flow_pct_opening_nav": 0.9328,
-          "method": "A1 - A0*(1 + category_performance)",
-          "estimated": true
-        },
-        "Monétaire": {
-          "estimated_flow_mad": 23354794855.07,
-          "estimated_flow_pct_opening_nav": 18.8148,
-          "method": "A1 - A0*(1 + category_performance)",
-          "estimated": true
-        },
-        "Obligations CT": {
-          "estimated_flow_mad": 10326237208.02,
-          "estimated_flow_pct_opening_nav": 8.4372,
-          "method": "A1 - A0*(1 + category_performance)",
-          "estimated": true
-        },
-        "Obligations MLT": {
-          "estimated_flow_mad": -131687802.85,
-          "estimated_flow_pct_opening_nav": -0.0373,
-          "method": "A1 - A0*(1 + category_performance)",
-          "estimated": true
-        }
-      }
-    },
-    {
-      "current_url": "https://www.ammc.ma/sites/default/files/STAT_OPCVM_HEBDO_AMMC_02102026.xls",
       "previous_url": "https://www.ammc.ma/sites/default/files/STAT_OPCVM_HEBDO_AMMC_25092026.xlsx",
       "flows": {
         "Actions": {
-          "estimated_flow_mad": -31383855.19,
-          "estimated_flow_pct_opening_nav": -0.0426,
+          "estimated_flow_mad": -2470246041.26,
+          "estimated_flow_pct_opening_nav": -3.3518,
           "method": "A1 - A0*(1 + category_performance)",
           "estimated": true
         },
         "Diversifiés": {
-          "estimated_flow_mad": -1306125488.24,
-          "estimated_flow_pct_opening_nav": -1.1936,
+          "estimated_flow_mad": -1554534746.35,
+          "estimated_flow_pct_opening_nav": -1.4206,
           "method": "A1 - A0*(1 + category_performance)",
           "estimated": true
         },
         "Monétaire": {
-          "estimated_flow_mad": -17601484433.96,
-          "estimated_flow_pct_opening_nav": -12.4251,
+          "estimated_flow_mad": 5815036581.02,
+          "estimated_flow_pct_opening_nav": 4.1049,
           "method": "A1 - A0*(1 + category_performance)",
           "estimated": true
         },
         "Obligations CT": {
-          "estimated_flow_mad": -3894956549.63,
-          "estimated_flow_pct_opening_nav": -3.0863,
+          "estimated_flow_mad": 6510397579.91,
+          "estimated_flow_pct_opening_nav": 5.1587,
           "method": "A1 - A0*(1 + category_performance)",
           "estimated": true
         },
         "Obligations MLT": {
-          "estimated_flow_mad": -1566651273.27,
-          "estimated_flow_pct_opening_nav": -0.4422,
+          "estimated_flow_mad": -1595716774.13,
+          "estimated_flow_pct_opening_nav": -0.4504,
           "method": "A1 - A0*(1 + category_performance)",
           "estimated": true
         }
@@ -8892,10 +8893,10 @@
     }
   ],
   "opcvm_signal": {
-    "score": 35,
+    "score": 23,
     "weeks": 15,
-    "recent_3w_avg_pct": 0.413,
-    "full_avg_pct": 0.5255,
+    "recent_3w_avg_pct": 0.3045,
+    "full_avg_pct": 0.3078,
     "persistence": -0.0667,
     "estimated": true,
     "method": "Actions adjusted flow + 25% Diversifies; 55% recent 3w + 25% full-period mean + 20% sign persistence"

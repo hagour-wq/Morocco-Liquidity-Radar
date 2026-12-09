@@ -34516,5 +34516,23 @@
     "source_url": "https://www.casablanca-bourse.com/live-market/indices/cours?symbol=MASI",
     "quality": "official_session_close",
     "collected_at": "2026-12-08T06:06:13.833565+00:00"
+  },
+  {
+    "date": "2026-12-08",
+    "masi": 16606.1759,
+    "masi_previous_close": 16647.1387,
+    "masi_high": 16728.5043,
+    "masi_low": 16606.1759,
+    "volume_mad": null,
+    "volume_mad_official": 288237829.51,
+    "breadth": 0.4038,
+    "advancers": 21,
+    "decliners": 31,
+    "instruments": 83,
+    "source": "Bourse de Casablanca (live-market, séance clôturée)",
+    "masi_source": "Bourse de Casablanca (live-market, séance clôturée)",
+    "source_url": "https://www.casablanca-bourse.com/live-market/indices/cours?symbol=MASI",
+    "quality": "official_session_close",
+    "collected_at": "2026-12-09T03:45:36.052208+00:00"
   }
 ]

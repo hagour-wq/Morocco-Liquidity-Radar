@@ -1138,5 +1138,81 @@
     "weekly_pct": 0.11868212791375193
    }
   }
+ },
+ "2026-11-27": {
+  "date": "2026-11-27",
+  "url": "https://www.ammc.ma/sites/default/files/STAT_OPCVM_HEBDO_AMMC%2027-11-2026.xls",
+  "nav": {
+   "Actions": {
+    "amount": 68542849844.1673,
+    "weekly_pct": -2.15549339813535,
+    "share_pct": 8.404392227226836,
+    "monthly_pct": 2.17556317108,
+    "annual_pct": -11.2286085109323,
+    "funds": 121
+   },
+   "Diversifiés": {
+    "amount": 104310098699.213,
+    "weekly_pct": -1.12935729039675,
+    "share_pct": 12.789999025748564,
+    "monthly_pct": -0.562192834307964,
+    "annual_pct": 1.52286177380094,
+    "funds": 144
+   },
+   "Monétaire": {
+    "amount": 144932937636.478,
+    "weekly_pct": -3.28371923664759,
+    "share_pct": 17.770974759737395,
+    "monthly_pct": 0.941547486030659,
+    "annual_pct": 31.6372706146615,
+    "funds": 73
+   },
+   "Obligations CT": {
+    "amount": 142622173945.263,
+    "weekly_pct": -0.852744317566413,
+    "share_pct": 17.487640109229602,
+    "monthly_pct": -0.138273360191785,
+    "annual_pct": 25.9734564255307,
+    "funds": 74
+   },
+   "Obligations MLT": {
+    "amount": 342962938959.772,
+    "weekly_pct": -0.275535500427624,
+    "share_pct": 42.052454267272616,
+    "monthly_pct": -0.939946920603755,
+    "annual_pct": -8.04807607109851,
+    "funds": 219
+   },
+   "Contractuel": {
+    "amount": 12188865221.73,
+    "weekly_pct": -11.0417547548089,
+    "share_pct": 1.4945396107853883,
+    "monthly_pct": -8.32389316904042,
+    "annual_pct": 38.4935186005309,
+    "funds": 6
+   }
+  },
+  "performance": {
+   "Actions": {
+    "index": 903.5945865468448,
+    "weekly_pct": -1.9234276870935947
+   },
+   "Diversifiés": {
+    "index": 653.0815447624161,
+    "weekly_pct": -0.9597787427622567
+   },
+   "Monétaire": {
+    "index": 180.496769085952,
+    "weekly_pct": 0.046777186005896
+   },
+   "Obligations CT": {
+    "index": 195.14695054752926,
+    "weekly_pct": 0.035885013670847704
+   },
+   "Obligations MLT": {
+    "index": 238.30058781110841,
+    "weekly_pct": -0.24819180163412935
+   }
+  }
  }
 }
