@@ -1,11 +1,11 @@
 {
   "as_of": "2026-12-09",
   "composite": 3,
-  "regime": "CALIBRATION",
-  "conclusion": "Market Flow neutre (+0). Momentum 1 séance +0.47% et 5 séances +0.52%. Couverture 70%.",
+  "regime": "NEUTRAL",
+  "conclusion": "Market Flow neutre (+1). Momentum 1 séance +0.47% et 5 séances +0.52%. Couverture 100%.",
   "scores": {
     "liquidity": 13,
-    "market_flow": 0,
+    "market_flow": 1,
     "global": -13
   },
   "sources": [
@@ -51,14 +51,16 @@
     "ret_1d_pct": 0.47,
     "ret_5d_pct": 0.52,
     "ret_20d_pct": -5.24,
-    "volume_vs_available_avg": null,
-    "breadth": 0.4259,
-    "coverage": 0.7,
+    "volume_vs_available_avg": 1.08,
+    "volume_sessions": 20,
+    "breadth": 0.4118,
+    "coverage": 1.0,
     "components_used": [
       "momentum",
+      "volume",
       "breadth"
     ],
-    "confidence": "medium"
+    "confidence": "high"
   },
   "rotation": {
     "reference_date": "2026-12-09",
@@ -274,7 +276,7 @@
     "status": "experimental",
     "method": "momentum_direction_5d",
     "source_file": "data/backtest.json",
-    "computed_at": "2026-12-10T07:49:14.213307+00:00",
+    "computed_at": "2026-12-10T08:43:12.876965+00:00",
     "history_sessions": 2017,
     "observations": 2012,
     "usable_5d": 1931,
@@ -283,9 +285,9 @@
   },
   "data_quality": {
     "market_history_sessions": 2017,
-    "market_flow_coverage": 0.7,
+    "market_flow_coverage": 1.0,
     "liquidity_coverage": 0.7,
-    "composite_status": "CALIBRATION",
+    "composite_status": "NEUTRAL",
     "official_opcvm_file": "STAT_OPCVM_HEBDO_AMMC_25092026.xlsx",
     "missing_priority": [
       "liquidité : opcvm estimée (pas de donnée officielle directe)",
@@ -308,16 +310,16 @@
     "liquidity": "OPCVM 40% + bank liquidity 30% + money market 20% + policy rate 10%; only verified numeric components are scored.",
     "caveat_opcvm": "Change in OPCVM assets is not treated as net subscriptions unless valuation effects are separated or the source explicitly reports subscriptions/redemptions."
   },
-  "composite_coverage": 0.74,
+  "composite_coverage": 0.85,
   "effective_weights": {
     "liquidity": 35.0,
-    "market_flow": 24.5,
+    "market_flow": 35.0,
     "global": 15.0
   },
-  "retrieved_at": "2026-12-10T07:49:13.757388+00:00",
+  "retrieved_at": "2026-12-10T08:43:12.774330+00:00",
   "market_data_status": "STALE_OR_CURRENT_BY_AS_OF",
   "market_snapshot": {
-    "masi": 16683.9453,
+    "masi": 16683.95,
     "drawdown_from_sample_peak_pct": -17.54,
     "sample_peak": 20233.5,
     "sample_low": 8987.89,
