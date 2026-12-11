@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T07:39:06.433589+00:00",
+  "checked_at": "2026-12-11T09:15:56.857620+00:00",
   "verified": true,
   "coverage": 1.0,
   "components": {
@@ -7,8 +7,8 @@
       "series": "DGS10",
       "source": "US_TREASURY",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "date": "2026-12-09",
-      "value": 4.92,
+      "date": "2026-12-10",
+      "value": 4.93,
       "change_5obs": -15.0,
       "score": 18.0,
       "verified": true,
@@ -18,10 +18,10 @@
       "series": "VIXCLS",
       "source": "CBOE",
       "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "date": "2026-12-09",
-      "value": 20.73,
-      "change_5obs": 13.839,
-      "score": -55.4,
+      "date": "2026-12-10",
+      "value": 26.23,
+      "change_5obs": 42.091,
+      "score": -100,
       "verified": true,
       "failed_sources": []
     },
@@ -29,10 +29,10 @@
       "series": "DXY",
       "source": "YAHOO_FINANCE",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d",
-      "date": "2026-12-10",
-      "value": 104.73600006103516,
-      "change_5obs": -0.289,
-      "score": 2.3,
+      "date": "2026-12-11",
+      "value": 105.04900360107422,
+      "change_5obs": 0.142,
+      "score": -1.1,
       "verified": true,
       "failed_sources": []
     },
@@ -40,14 +40,14 @@
       "series": "SP500",
       "source": "YAHOO_FINANCE",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1mo&interval=1d",
-      "date": "2026-12-09",
-      "value": 7258.06982421875,
-      "change_5obs": -1.935,
-      "score": -15.5,
+      "date": "2026-12-10",
+      "value": 7046.56982421875,
+      "change_5obs": -4.853,
+      "score": -38.8,
       "verified": true,
       "failed_sources": []
     }
   },
   "method": "Four equally weighted five-observation risk impulses; experimental diagnostic.",
-  "score": -13
+  "score": -30
 }

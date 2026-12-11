@@ -1,12 +1,12 @@
 {
   "as_of": "2026-12-09",
-  "composite": 3,
+  "composite": 0,
   "regime": "NEUTRAL",
   "conclusion": "Market Flow neutre (+1). Momentum 1 séance +0.47% et 5 séances +0.52%. Couverture 100%.",
   "scores": {
     "liquidity": 13,
     "market_flow": 1,
-    "global": -13
+    "global": -30
   },
   "sources": [
     {
@@ -36,8 +36,8 @@
     {
       "name": "Bourse de Casablanca",
       "dataset": "Cours, volumes et secteurs (81 actions) ; MASI (résumés de séance)",
-      "reference_date": "09/12/2026",
-      "status": "OFFICIEL · 67 titres échangés sur 83",
+      "reference_date": "10/12/2026",
+      "status": "OFFICIEL · 71 titres échangés sur 83",
       "freshness": "quotidienne",
       "official_page": "https://www.casablanca-bourse.com/"
     }
@@ -63,122 +63,122 @@
     "confidence": "high"
   },
   "rotation": {
-    "reference_date": "2026-12-09",
+    "reference_date": "2026-12-10",
     "quality": "official_session",
     "source": "Bourse de Casablanca — cours officiels (stock-historical)",
-    "computed_at": "2026-12-10T07:49:14.048118+00:00",
+    "computed_at": "2026-12-11T09:27:22.025695+00:00",
     "min_turnover_mad": 100000,
     "sectors": [
       {
-        "name": "Mines",
-        "change_pct": 4.09
+        "name": "Electricité",
+        "change_pct": 2.02
+      },
+      {
+        "name": "Industrie Pharmaceutique",
+        "change_pct": 1.79
       },
       {
         "name": "Participation et promotion immobilières",
-        "change_pct": 1.75
+        "change_pct": 1.24
       },
       {
-        "name": "Chimie",
-        "change_pct": 0.94
+        "name": "Services de transport",
+        "change_pct": -1.27
       },
       {
-        "name": "Electricité",
-        "change_pct": -1.37
+        "name": "Ingénieries et Biens d'Equipement Industriels",
+        "change_pct": -1.44
       },
       {
-        "name": "Boissons",
-        "change_pct": -2.28
-      },
-      {
-        "name": "Assurances",
-        "change_pct": -2.31
+        "name": "Sociétés de Portefeuilles / Holdings",
+        "change_pct": -1.58
       }
     ],
     "leaders": [
       {
-        "ticker": "CMT",
-        "name": "COMPAGNIE MINIERE DE TOUISSIT",
-        "change_pct": 6.44
+        "ticker": "NRJ",
+        "name": "JET ENERGY",
+        "change_pct": 4.34
       },
       {
-        "ticker": "MNG",
-        "name": "MANAGEM",
-        "change_pct": 4.12
+        "ticker": "HPS",
+        "name": "HIGHTECH PAYMENT SYSTEMS",
+        "change_pct": 2.67
       },
       {
         "ticker": "ADH",
         "name": "DOUJA PROMOTION GROUPE ADDOHA",
-        "change_pct": 3.16
-      },
-      {
-        "ticker": "CIH",
-        "name": "CREDIT IMMOBILIER ET HOTELIER",
-        "change_pct": 1.58
-      },
-      {
-        "ticker": "S2M",
-        "name": "SOCIETE MAGHREBINE DE MONETIQUE",
-        "change_pct": 1.46
-      }
-    ],
-    "laggards": [
-      {
-        "ticker": "WAA",
-        "name": "WAFA ASSURANCE",
-        "change_pct": -5.64
-      },
-      {
-        "ticker": "SNA",
-        "name": "STOKVIS NORD AFRIQUE",
-        "change_pct": -2.15
-      },
-      {
-        "ticker": "SOT",
-        "name": "SOCIETE DE THERAPEUTIQUE MAROCAINE",
-        "change_pct": -2.02
+        "change_pct": 2.6
       },
       {
         "ticker": "TMA",
         "name": "TOTALENERGIES MARKETING MAROC",
-        "change_pct": -1.56
+        "change_pct": 1.98
       },
       {
-        "ticker": "SBM",
-        "name": "SOCIETE DES BOISSONS DU MAROC",
-        "change_pct": -1.47
+        "ticker": "TQM",
+        "name": "TAQA MOROCCO",
+        "change_pct": 1.85
       }
     ],
-    "active": [
+    "laggards": [
       {
-        "ticker": "IAM",
-        "name": "ITISSALAT AL-MAGHRIB",
-        "volume_mad": 38099391.98
+        "ticker": "DHO",
+        "name": "DELTA HOLDING",
+        "change_pct": -1.83
       },
       {
-        "ticker": "CMT",
-        "name": "COMPAGNIE MINIERE DE TOUISSIT",
-        "volume_mad": 26359553.0
+        "ticker": "BCP",
+        "name": "BANQUE CENTRALE POPULAIRE",
+        "change_pct": -1.76
       },
       {
-        "ticker": "MNG",
-        "name": "MANAGEM",
-        "volume_mad": 25496483.0
+        "ticker": "VCN",
+        "name": "VICENNE",
+        "change_pct": -1.41
+      },
+      {
+        "ticker": "CIH",
+        "name": "CREDIT IMMOBILIER ET HOTELIER",
+        "change_pct": -1.3
       },
       {
         "ticker": "MSA",
         "name": "SOCIETE D'EXPLOITATION DES PORTS - MARSA MAROC",
-        "volume_mad": 25394567.0
+        "change_pct": -1.27
+      }
+    ],
+    "active": [
+      {
+        "ticker": "MNG",
+        "name": "MANAGEM",
+        "volume_mad": 351817832.0
+      },
+      {
+        "ticker": "TQM",
+        "name": "TAQA MOROCCO",
+        "volume_mad": 333493479.0
+      },
+      {
+        "ticker": "RIS",
+        "name": "RISMA",
+        "volume_mad": 233995117.25
+      },
+      {
+        "ticker": "CDM",
+        "name": "CREDIT DU MAROC",
+        "volume_mad": 187110646.1
       },
       {
         "ticker": "ATW",
         "name": "ATTIJARIWAFA BANK",
-        "volume_mad": 20660542.9
+        "volume_mad": 92233572.9
       }
     ],
     "breadth": {
-      "advancers": 23,
-      "decliners": 31,
-      "traded": 67,
+      "advancers": 25,
+      "decliners": 33,
+      "traded": 71,
       "listed": 83
     }
   },
@@ -276,7 +276,7 @@
     "status": "experimental",
     "method": "momentum_direction_5d",
     "source_file": "data/backtest.json",
-    "computed_at": "2026-12-10T08:43:12.876965+00:00",
+    "computed_at": "2026-12-11T09:27:22.127371+00:00",
     "history_sessions": 2017,
     "observations": 2012,
     "usable_5d": 1931,
@@ -316,7 +316,7 @@
     "market_flow": 35.0,
     "global": 15.0
   },
-  "retrieved_at": "2026-12-10T08:43:12.774330+00:00",
+  "retrieved_at": "2026-12-11T09:27:21.860456+00:00",
   "market_data_status": "STALE_OR_CURRENT_BY_AS_OF",
   "market_snapshot": {
     "masi": 16683.95,
@@ -326,7 +326,7 @@
     "sessions": 2017
   },
   "global_detail": {
-    "checked_at": "2026-12-10T07:39:06.433589+00:00",
+    "checked_at": "2026-12-11T09:15:56.857620+00:00",
     "verified": true,
     "coverage": 1.0,
     "components": {
@@ -334,8 +334,8 @@
         "series": "DGS10",
         "source": "US_TREASURY",
         "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-        "date": "2026-12-09",
-        "value": 4.92,
+        "date": "2026-12-10",
+        "value": 4.93,
         "change_5obs": -15.0,
         "score": 18.0,
         "verified": true,
@@ -345,10 +345,10 @@
         "series": "VIXCLS",
         "source": "CBOE",
         "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-        "date": "2026-12-09",
-        "value": 20.73,
-        "change_5obs": 13.839,
-        "score": -55.4,
+        "date": "2026-12-10",
+        "value": 26.23,
+        "change_5obs": 42.091,
+        "score": -100,
         "verified": true,
         "failed_sources": []
       },
@@ -356,10 +356,10 @@
         "series": "DXY",
         "source": "YAHOO_FINANCE",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d",
-        "date": "2026-12-10",
-        "value": 104.73600006103516,
-        "change_5obs": -0.289,
-        "score": 2.3,
+        "date": "2026-12-11",
+        "value": 105.04900360107422,
+        "change_5obs": 0.142,
+        "score": -1.1,
         "verified": true,
         "failed_sources": []
       },
@@ -367,16 +367,16 @@
         "series": "SP500",
         "source": "YAHOO_FINANCE",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1mo&interval=1d",
-        "date": "2026-12-09",
-        "value": 7258.06982421875,
-        "change_5obs": -1.935,
-        "score": -15.5,
+        "date": "2026-12-10",
+        "value": 7046.56982421875,
+        "change_5obs": -4.853,
+        "score": -38.8,
         "verified": true,
         "failed_sources": []
       }
     },
     "method": "Four equally weighted five-observation risk impulses; experimental diagnostic.",
-    "score": -13,
+    "score": -30,
     "fresh_for_scoring": true
   }
 }
