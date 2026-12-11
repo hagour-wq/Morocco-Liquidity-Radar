@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-10T07:55:38.006478+00:00",
+  "checked_at": "2026-12-11T09:28:37.991829+00:00",
   "url": "https://www.yuna.ma/bourse/en-direct",
   "status": "REACHABLE_HTML_DISCOVERY",
   "access": true,
   "source_policy": "No undocumented CSV endpoints and no fabricated historical bars",
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "bytes": 186935,
+  "bytes": 186964,
   "has_casablanca": true,
   "has_isin": true,
   "has_mad": true,
   "historical_ui": true,
   "dates_sample": [
     "2015-12-29",
-    "2026-12-10",
-    "2026-12-09"
+    "2026-12-11",
+    "2026-12-10"
   ],
   "relevant_links": [
     "/bourse",
@@ -24,8 +24,8 @@
     "/bourse/sodep-marsa-maroc",
     "/bourse/bcp",
     "/bourse/bank-of-africa",
-    "/bourse/lafargeholcim-maroc",
     "/bourse/taqa-morocco",
+    "/bourse/lafargeholcim-maroc",
     "/bourse/sgtm-s-a",
     "/bourse/tgcc-s-a",
     "/bourse/ciments-du-maroc",
@@ -39,10 +39,10 @@
     "/bourse/sothema",
     "/bourse/totalenergies-marketing-maroc",
     "/bourse/cdm",
-    "/bourse/lesieur-cristal",
     "/bourse/alliances",
-    "/bourse/atlantasanad",
+    "/bourse/lesieur-cristal",
     "/bourse/sonasid",
+    "/bourse/atlantasanad",
     "/bourse/cfg-bank",
     "/bourse/compagnie-miniere-de-touissit-s-a",
     "/bourse/auto-nejma",
@@ -53,10 +53,10 @@
     "/bourse/cash-plus-s-a",
     "/bourse/risma",
     "/bourse/t2s-group-holding",
+    "/bourse/jet-contractors",
     "/bourse/cmgp-group",
     "/bourse/residences-dar-saada",
-    "/bourse/jet-contractors",
-    "/bourse/delta-holding"
+    "/bourse/hps"
   ],
   "scripts": [
     "/_next/static/chunks/4a7b0c69-c28b3c0d6d42b12c.js",
