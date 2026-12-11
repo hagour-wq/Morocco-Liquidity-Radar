@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T09:27:31.355606+00:00",
+ "generated_at": "2026-12-11T09:59:12.571733+00:00",
  "status": "RESEARCH_ONLY",
  "proxy_validation": {
-  "pairs": 759,
+  "pairs": 760,
   "correlation": 0.986,
   "mean_abs_gap_bp": 10.7,
   "note": "Rendements quotidiens du proxy vs MASI officiel/secondaire sur les séances communes."
