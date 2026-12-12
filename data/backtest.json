@@ -1,35 +1,35 @@
 {
   "method": "Momentum diagnostic; not a validated investment strategy.",
-  "history_sessions": 2018,
-  "observations": 2013,
+  "history_sessions": 2019,
+  "observations": 2014,
   "gap_policy": "returns only within contiguous market blocks; max calendar gap 10 days",
   "horizons": {
     "1d": {
-      "n": 1936,
+      "n": 1937,
       "directional_accuracy_pct": 55.1,
       "avg_forward_pct": 0.02
     },
     "5d": {
-      "n": 1932,
+      "n": 1933,
       "directional_accuracy_pct": 54.3,
-      "avg_forward_pct": 0.12
+      "avg_forward_pct": 0.11
     },
     "10d": {
-      "n": 1927,
-      "directional_accuracy_pct": 52.9,
+      "n": 1928,
+      "directional_accuracy_pct": 53.0,
       "avg_forward_pct": 0.24
     },
     "20d": {
-      "n": 1917,
+      "n": 1918,
       "directional_accuracy_pct": 53.3,
-      "avg_forward_pct": 0.48
+      "avg_forward_pct": 0.47
     }
   },
   "signal_counts": {
     "risk_on_like": 171,
-    "risk_off_like": 161
+    "risk_off_like": 162
   },
-  "usable_5d": 1932,
+  "usable_5d": 1933,
   "directional_accuracy_5d_pct": 54.3,
   "sample_warning": "Interpret only after sufficient historical depth; no transaction costs or execution model.",
   "series": [
@@ -15983,7 +15983,7 @@
       "fwd_1d_pct": -0.46,
       "fwd_5d_pct": -2.61,
       "fwd_10d_pct": -4.56,
-      "fwd_20d_pct": null
+      "fwd_20d_pct": -7.13
     },
     {
       "date": "2026-11-13",
@@ -16062,7 +16062,7 @@
       "score": -5,
       "fwd_1d_pct": 0.71,
       "fwd_5d_pct": 0.61,
-      "fwd_10d_pct": null,
+      "fwd_10d_pct": -2.7,
       "fwd_20d_pct": null
     },
     {
@@ -16101,7 +16101,7 @@
       "date": "2026-12-04",
       "score": 9,
       "fwd_1d_pct": -0.53,
-      "fwd_5d_pct": null,
+      "fwd_5d_pct": -3.29,
       "fwd_10d_pct": null,
       "fwd_20d_pct": null
     },
@@ -16132,6 +16132,14 @@
     {
       "date": "2026-12-10",
       "score": -1,
+      "fwd_1d_pct": -2.87,
+      "fwd_5d_pct": null,
+      "fwd_10d_pct": null,
+      "fwd_20d_pct": null
+    },
+    {
+      "date": "2026-12-11",
+      "score": -51,
       "fwd_1d_pct": null,
       "fwd_5d_pct": null,
       "fwd_10d_pct": null,

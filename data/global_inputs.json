@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T09:15:56.857620+00:00",
+  "checked_at": "2026-12-12T09:37:35.525559+00:00",
   "verified": true,
   "coverage": 1.0,
   "components": {
@@ -7,10 +7,10 @@
       "series": "DGS10",
       "source": "US_TREASURY",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "date": "2026-12-10",
-      "value": 4.93,
-      "change_5obs": -15.0,
-      "score": 18.0,
+      "date": "2026-12-11",
+      "value": 4.88,
+      "change_5obs": -13.0,
+      "score": 15.6,
       "verified": true,
       "failed_sources": []
     },
@@ -18,10 +18,10 @@
       "series": "VIXCLS",
       "source": "CBOE",
       "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "date": "2026-12-10",
-      "value": 26.23,
-      "change_5obs": 42.091,
-      "score": -100,
+      "date": "2026-12-11",
+      "value": 23.25,
+      "change_5obs": 7.291,
+      "score": -29.2,
       "verified": true,
       "failed_sources": []
     },
@@ -30,9 +30,9 @@
       "source": "YAHOO_FINANCE",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d",
       "date": "2026-12-11",
-      "value": 105.04900360107422,
-      "change_5obs": 0.142,
-      "score": -1.1,
+      "value": 105.51000213623047,
+      "change_5obs": 0.582,
+      "score": -4.7,
       "verified": true,
       "failed_sources": []
     },
@@ -40,14 +40,14 @@
       "series": "SP500",
       "source": "YAHOO_FINANCE",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1mo&interval=1d",
-      "date": "2026-12-10",
-      "value": 7046.56982421875,
-      "change_5obs": -4.853,
-      "score": -38.8,
+      "date": "2026-12-11",
+      "value": 7066.169921875,
+      "change_5obs": -3.164,
+      "score": -25.3,
       "verified": true,
       "failed_sources": []
     }
   },
   "method": "Four equally weighted five-observation risk impulses; experimental diagnostic.",
-  "score": -30
+  "score": -11
 }

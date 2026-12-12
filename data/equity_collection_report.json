@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-11T09:15:57.674014+00:00",
+  "run_at": "2026-12-12T09:37:36.398926+00:00",
   "source": "Bourse de Casablanca",
   "endpoint": "https://www.casablanca-bourse.com/api/boursenova/stock-historical",
   "session_status": "closed",
@@ -10,11 +10,11 @@
     "ADH": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 39.5,
+      "last_date": "2026-12-11",
+      "last_close": 38.2,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -31,11 +31,11 @@
     "ADI": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 328.1,
+      "last_date": "2026-12-11",
+      "last_close": 325.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -52,11 +52,11 @@
     "AFI": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 325.0,
+      "last_date": "2026-12-11",
+      "last_close": 324.8,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -73,11 +73,11 @@
     "AFM": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 1240.0,
+      "last_date": "2026-12-11",
+      "last_close": 1239.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -94,25 +94,25 @@
     "AGM": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_close": 6700.0,
       "flagged_sessions": 0,
       "flags_sample": [],
-      "no_trade_sessions": 545,
+      "no_trade_sessions": 546,
       "incomplete_volume_sessions": [],
       "corporate_actions_suspected": []
     },
     "AKT": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 1005.0,
+      "last_date": "2026-12-11",
+      "last_close": 976.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -129,11 +129,11 @@
     "ALM": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 1835.0,
+      "last_date": "2026-12-11",
+      "last_close": 1800.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -150,11 +150,11 @@
     "ARD": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 429.0,
+      "last_date": "2026-12-11",
+      "last_close": 432.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -171,11 +171,11 @@
     "ATH": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 58.1,
+      "last_date": "2026-12-11",
+      "last_close": 57.63,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -192,11 +192,11 @@
     "ATL": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 115.0,
+      "last_date": "2026-12-11",
+      "last_close": 111.75,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -213,11 +213,11 @@
     "ATW": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 674.9,
+      "last_date": "2026-12-11",
+      "last_close": 661.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -234,26 +234,26 @@
     "BAL": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_close": 195.65,
       "flagged_sessions": 0,
       "flags_sample": [],
-      "no_trade_sessions": 499,
+      "no_trade_sessions": 500,
       "incomplete_volume_sessions": [],
       "corporate_actions_suspected": []
     },
     "BCI": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_close": null,
-      "flagged_sessions": 5,
+      "flagged_sessions": 6,
       "flags_sample": [
         [
           "2026-09-17",
@@ -276,7 +276,7 @@
           "close_non_positive"
         ]
       ],
-      "no_trade_sessions": 93,
+      "no_trade_sessions": 94,
       "incomplete_volume_sessions": [
         "2026-09-17"
       ],
@@ -285,11 +285,11 @@
     "BCP": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 245.0,
+      "last_date": "2026-12-11",
+      "last_close": 244.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -306,11 +306,11 @@
     "BOA": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 186.0,
+      "last_date": "2026-12-11",
+      "last_close": 180.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -327,10 +327,10 @@
     "CAP": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 247,
+      "sessions": 248,
       "received": 31,
       "first_date": "2025-12-08",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_close": 212.0,
       "flagged_sessions": 1,
       "flags_sample": [
@@ -348,11 +348,11 @@
     "CDM": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 920.0,
+      "last_date": "2026-12-11",
+      "last_close": 905.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -369,11 +369,11 @@
     "CFG": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 732,
+      "sessions": 733,
       "received": 31,
       "first_date": "2023-12-18",
-      "last_date": "2026-12-10",
-      "last_close": 190.0,
+      "last_date": "2026-12-11",
+      "last_close": 189.9,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -390,11 +390,11 @@
     "CIH": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 310.9,
+      "last_date": "2026-12-11",
+      "last_close": 301.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -411,11 +411,11 @@
     "CMA": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 1340.0,
+      "last_date": "2026-12-11",
+      "last_close": 1250.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -432,11 +432,11 @@
     "CMG": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 488,
+      "sessions": 489,
       "received": 31,
       "first_date": "2024-12-16",
-      "last_date": "2026-12-10",
-      "last_close": 252.0,
+      "last_date": "2026-12-11",
+      "last_close": 250.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -453,11 +453,11 @@
     "CMT": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 3839.0,
+      "last_date": "2026-12-11",
+      "last_close": 3624.0,
       "flagged_sessions": 39,
       "flags_sample": [
         [
@@ -498,11 +498,11 @@
     "COL": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 73.97,
+      "last_date": "2026-12-11",
+      "last_close": 71.5,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -519,11 +519,11 @@
     "CRS": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 18.1,
+      "last_date": "2026-12-11",
+      "last_close": 18.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -540,11 +540,11 @@
     "CSR": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 172.95,
+      "last_date": "2026-12-11",
+      "last_close": 166.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -561,11 +561,11 @@
     "CTM": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 786.0,
+      "last_date": "2026-12-11",
+      "last_close": 796.8,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -582,11 +582,11 @@
     "DHO": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 45.0,
+      "last_date": "2026-12-11",
+      "last_close": 44.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -603,12 +603,12 @@
     "DIS": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_close": null,
-      "flagged_sessions": 770,
+      "flagged_sessions": 771,
       "flags_sample": [
         [
           "2023-10-23",
@@ -631,19 +631,19 @@
           "close_non_positive"
         ]
       ],
-      "no_trade_sessions": 771,
+      "no_trade_sessions": 772,
       "incomplete_volume_sessions": [],
       "corporate_actions_suspected": []
     },
     "DLM": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_close": null,
-      "flagged_sessions": 770,
+      "flagged_sessions": 771,
       "flags_sample": [
         [
           "2023-10-23",
@@ -666,32 +666,32 @@
           "close_non_positive"
         ]
       ],
-      "no_trade_sessions": 771,
+      "no_trade_sessions": 772,
       "incomplete_volume_sessions": [],
       "corporate_actions_suspected": []
     },
     "DRI": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_close": 3980.0,
       "flagged_sessions": 0,
       "flags_sample": [],
-      "no_trade_sessions": 665,
+      "no_trade_sessions": 666,
       "incomplete_volume_sessions": [],
       "corporate_actions_suspected": []
     },
     "DWY": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 735.0,
+      "last_date": "2026-12-11",
+      "last_close": 733.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -708,11 +708,11 @@
     "DYT": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 340.3,
+      "last_date": "2026-12-11",
+      "last_close": 340.7,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -729,11 +729,11 @@
     "EQD": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 1480.0,
+      "last_date": "2026-12-11",
+      "last_close": 1459.0,
       "flagged_sessions": 44,
       "flags_sample": [
         [
@@ -764,10 +764,10 @@
     "FBR": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_close": 295.0,
       "flagged_sessions": 1,
       "flags_sample": [
@@ -785,11 +785,11 @@
     "GAZ": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 3698.0,
+      "last_date": "2026-12-11",
+      "last_close": 3650.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -806,11 +806,11 @@
     "GTM": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 241,
+      "sessions": 242,
       "received": 31,
       "first_date": "2025-12-16",
-      "last_date": "2026-12-10",
-      "last_close": 564.9,
+      "last_date": "2026-12-11",
+      "last_close": 551.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -827,11 +827,11 @@
     "HPS": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 539.0,
+      "last_date": "2026-12-11",
+      "last_close": 510.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -848,11 +848,11 @@
     "IAM": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 88.0,
+      "last_date": "2026-12-11",
+      "last_close": 84.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -869,10 +869,10 @@
     "IBC": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_close": 46.61,
       "flagged_sessions": 1,
       "flags_sample": [
@@ -881,7 +881,7 @@
           "incomplete_volume,stale_copy_of_previous_session"
         ]
       ],
-      "no_trade_sessions": 124,
+      "no_trade_sessions": 125,
       "incomplete_volume_sessions": [
         "2026-09-17"
       ],
@@ -890,11 +890,11 @@
     "IMO": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 91.9,
+      "last_date": "2026-12-11",
+      "last_close": 91.6,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -911,11 +911,11 @@
     "INV": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 110.95,
+      "last_date": "2026-12-11",
+      "last_close": 106.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -932,11 +932,11 @@
     "JET": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 1415.0,
+      "last_date": "2026-12-11",
+      "last_close": 1400.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -953,12 +953,12 @@
     "LBV": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_close": null,
-      "flagged_sessions": 5,
+      "flagged_sessions": 6,
       "flags_sample": [
         [
           "2026-09-17",
@@ -981,7 +981,7 @@
           "close_non_positive"
         ]
       ],
-      "no_trade_sessions": 39,
+      "no_trade_sessions": 40,
       "incomplete_volume_sessions": [
         "2026-09-17"
       ],
@@ -990,11 +990,11 @@
     "LES": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 257.0,
+      "last_date": "2026-12-11",
+      "last_close": 250.2,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1011,11 +1011,11 @@
     "LHM": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 1600.0,
+      "last_date": "2026-12-11",
+      "last_close": 1500.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1032,11 +1032,11 @@
     "LPH": {
       "status": "OK",
       "mode": "full",
-      "sessions": 12,
-      "received": 12,
+      "sessions": 13,
+      "received": 13,
       "first_date": "2026-11-25",
-      "last_date": "2026-12-10",
-      "last_close": 321.0,
+      "last_date": "2026-12-11",
+      "last_close": 320.0,
       "flagged_sessions": 0,
       "flags_sample": [],
       "no_trade_sessions": 0,
@@ -1046,10 +1046,10 @@
     "M2M": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_close": 373.0,
       "flagged_sessions": 1,
       "flags_sample": [
@@ -1058,7 +1058,7 @@
           "incomplete_volume,stale_copy_of_previous_session"
         ]
       ],
-      "no_trade_sessions": 247,
+      "no_trade_sessions": 248,
       "incomplete_volume_sessions": [
         "2026-09-17"
       ],
@@ -1067,10 +1067,10 @@
     "MAB": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_close": 885.0,
       "flagged_sessions": 1,
       "flags_sample": [
@@ -1088,11 +1088,11 @@
     "MDP": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 21.38,
+      "last_date": "2026-12-11",
+      "last_close": 21.24,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1109,11 +1109,11 @@
     "MIC": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 753.0,
+      "last_date": "2026-12-11",
+      "last_close": 731.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1130,10 +1130,10 @@
     "MLE": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_close": 356.0,
       "flagged_sessions": 1,
       "flags_sample": [
@@ -1142,7 +1142,7 @@
           "incomplete_volume,stale_copy_of_previous_session"
         ]
       ],
-      "no_trade_sessions": 498,
+      "no_trade_sessions": 499,
       "incomplete_volume_sessions": [
         "2026-09-17"
       ],
@@ -1151,11 +1151,11 @@
     "MNG": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 1271.0,
+      "last_date": "2026-12-11",
+      "last_close": 1230.0,
       "flagged_sessions": 3,
       "flags_sample": [
         [
@@ -1188,11 +1188,11 @@
     "MOX": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 377.9,
+      "last_date": "2026-12-11",
+      "last_close": 377.05,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1209,11 +1209,11 @@
     "MSA": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 780.0,
+      "last_date": "2026-12-11",
+      "last_close": 770.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1230,11 +1230,11 @@
     "MUT": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 230.05,
+      "last_date": "2026-12-11",
+      "last_close": 222.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1251,25 +1251,25 @@
     "NEJ": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_close": 6041.0,
       "flagged_sessions": 0,
       "flags_sample": [],
-      "no_trade_sessions": 701,
+      "no_trade_sessions": 702,
       "incomplete_volume_sessions": [],
       "corporate_actions_suspected": []
     },
     "NKL": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 44.52,
+      "last_date": "2026-12-11",
+      "last_close": 44.6,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1286,11 +1286,11 @@
     "NRJ": {
       "status": "OK",
       "mode": "full",
-      "sessions": 18,
-      "received": 18,
+      "sessions": 19,
+      "received": 19,
       "first_date": "2026-11-16",
-      "last_date": "2026-12-10",
-      "last_close": 214.0,
+      "last_date": "2026-12-11",
+      "last_close": 210.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1305,10 +1305,10 @@
     "OUL": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_close": 1013.0,
       "flagged_sessions": 1,
       "flags_sample": [
@@ -1317,7 +1317,7 @@
           "incomplete_volume,stale_copy_of_previous_session"
         ]
       ],
-      "no_trade_sessions": 528,
+      "no_trade_sessions": 529,
       "incomplete_volume_sessions": [
         "2026-09-17"
       ],
@@ -1326,11 +1326,11 @@
     "PRO": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 1415.0,
+      "last_date": "2026-12-11",
+      "last_close": 1414.0,
       "flagged_sessions": 0,
       "flags_sample": [],
       "no_trade_sessions": 473,
@@ -1340,11 +1340,11 @@
     "RDS": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 163.0,
+      "last_date": "2026-12-11",
+      "last_close": 165.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1361,24 +1361,24 @@
     "REB": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_close": 88.0,
       "flagged_sessions": 0,
       "flags_sample": [],
-      "no_trade_sessions": 415,
+      "no_trade_sessions": 416,
       "incomplete_volume_sessions": [],
       "corporate_actions_suspected": []
     },
     "RIS": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_close": 296.0,
       "flagged_sessions": 1,
       "flags_sample": [
@@ -1396,11 +1396,11 @@
     "S2M": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 457.55,
+      "last_date": "2026-12-11",
+      "last_close": 445.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1417,11 +1417,11 @@
     "SAH": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 3490.0,
+      "last_date": "2026-12-11",
+      "last_close": 3200.0,
       "flagged_sessions": 26,
       "flags_sample": [
         [
@@ -1454,12 +1454,12 @@
     "SAM": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_close": null,
-      "flagged_sessions": 770,
+      "flagged_sessions": 771,
       "flags_sample": [
         [
           "2023-10-23",
@@ -1482,18 +1482,18 @@
           "close_non_positive"
         ]
       ],
-      "no_trade_sessions": 771,
+      "no_trade_sessions": 772,
       "incomplete_volume_sessions": [],
       "corporate_actions_suspected": []
     },
     "SBM": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 1949.0,
+      "last_date": "2026-12-11",
+      "last_close": 1937.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1510,11 +1510,11 @@
     "SID": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 1789.0,
+      "last_date": "2026-12-11",
+      "last_close": 1760.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1531,10 +1531,10 @@
     "SLF": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_close": 417.0,
       "flagged_sessions": 1,
       "flags_sample": [
@@ -1552,11 +1552,11 @@
     "SMI": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 3545.0,
+      "last_date": "2026-12-11",
+      "last_close": 3498.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1573,11 +1573,11 @@
     "SNA": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 45.3,
+      "last_date": "2026-12-11",
+      "last_close": 45.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1594,11 +1594,11 @@
     "SNP": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 249.95,
+      "last_date": "2026-12-11",
+      "last_close": 243.5,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1615,11 +1615,11 @@
     "SOT": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 311.9,
+      "last_date": "2026-12-11",
+      "last_close": 312.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1642,10 +1642,10 @@
     "SRM": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_close": 430.9,
       "flagged_sessions": 1,
       "flags_sample": [
@@ -1654,7 +1654,7 @@
           "incomplete_volume,stale_copy_of_previous_session"
         ]
       ],
-      "no_trade_sessions": 205,
+      "no_trade_sessions": 206,
       "incomplete_volume_sessions": [
         "2026-09-17"
       ],
@@ -1663,11 +1663,11 @@
     "STR": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 137.0,
+      "last_date": "2026-12-11",
+      "last_close": 135.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1684,11 +1684,11 @@
     "T2S": {
       "status": "OK",
       "mode": "full",
-      "sessions": 91,
-      "received": 91,
+      "sessions": 92,
+      "received": 92,
       "first_date": "2026-07-27",
-      "last_date": "2026-12-10",
-      "last_close": 193.6,
+      "last_date": "2026-12-11",
+      "last_close": 190.5,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1705,11 +1705,11 @@
     "TGC": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 609.0,
+      "last_date": "2026-12-11",
+      "last_close": 575.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1726,11 +1726,11 @@
     "TMA": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 1290.0,
+      "last_date": "2026-12-11",
+      "last_close": 1175.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1747,11 +1747,11 @@
     "TQM": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 1594.0,
+      "last_date": "2026-12-11",
+      "last_close": 1488.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1768,25 +1768,25 @@
     "UMR": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_close": 187.5,
       "flagged_sessions": 0,
       "flags_sample": [],
-      "no_trade_sessions": 570,
+      "no_trade_sessions": 571,
       "incomplete_volume_sessions": [],
       "corporate_actions_suspected": []
     },
     "VCN": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 344,
+      "sessions": 345,
       "received": 31,
       "first_date": "2025-07-15",
-      "last_date": "2026-12-10",
-      "last_close": 280.0,
+      "last_date": "2026-12-11",
+      "last_close": 270.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1803,11 +1803,11 @@
     "WAA": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
-      "last_close": 5121.0,
+      "last_date": "2026-12-11",
+      "last_close": 4860.0,
       "flagged_sessions": 1,
       "flags_sample": [
         [
@@ -1824,10 +1824,10 @@
     "ZDJ": {
       "status": "OK",
       "mode": "incremental",
-      "sessions": 771,
+      "sessions": 772,
       "received": 31,
       "first_date": "2023-10-23",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_close": 265.7,
       "flagged_sessions": 1,
       "flags_sample": [
@@ -1836,7 +1836,7 @@
           "incomplete_volume,stale_copy_of_previous_session"
         ]
       ],
-      "no_trade_sessions": 339,
+      "no_trade_sessions": 340,
       "incomplete_volume_sessions": [
         "2026-09-17"
       ],
