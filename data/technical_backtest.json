@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T14:09:52.677616+00:00",
+ "generated_at": "2026-12-15T14:54:35.961354+00:00",
  "status": "RESEARCH_ONLY",
  "proxy_validation": {
-  "pairs": 761,
+  "pairs": 762,
   "correlation": 0.987,
   "mean_abs_gap_bp": 10.7,
   "note": "Rendements quotidiens du proxy vs MASI officiel/secondaire sur les séances communes."
@@ -492,11 +492,11 @@
     ]
    },
    "masi_official": {
-    "total_return_pct": 27.6,
-    "annualized_return_pct": 8.76,
-    "annualized_volatility_pct": 16.0,
-    "max_drawdown_pct": -19.29,
-    "sharpe": 0.41,
+    "total_return_pct": 29.06,
+    "annualized_return_pct": 9.19,
+    "annualized_volatility_pct": 15.94,
+    "max_drawdown_pct": -18.37,
+    "sharpe": 0.44,
     "periods": 142,
     "equity_curve": [
      1.0,
@@ -641,12 +641,12 @@
      1.33091,
      1.3206,
      1.31235,
-     1.27599
+     1.29062
     ]
    },
    "excess_vs_masi": {
-    "mean_period_pct": -0.015,
-    "t_stat": -0.08,
+    "mean_period_pct": -0.023,
+    "t_stat": -0.13,
     "hit_rate_pct": 40.1
    },
    "excess_vs_proxy": {
@@ -1075,11 +1075,11 @@
     ]
    },
    "masi_official": {
-    "total_return_pct": 27.6,
-    "annualized_return_pct": 8.76,
-    "annualized_volatility_pct": 16.81,
-    "max_drawdown_pct": -19.23,
-    "sharpe": 0.39,
+    "total_return_pct": 29.06,
+    "annualized_return_pct": 9.19,
+    "annualized_volatility_pct": 16.73,
+    "max_drawdown_pct": -18.31,
+    "sharpe": 0.41,
     "periods": 71,
     "equity_curve": [
      1.0,
@@ -1153,12 +1153,12 @@
      1.32451,
      1.36763,
      1.3206,
-     1.27599
+     1.29062
     ]
    },
    "excess_vs_masi": {
-    "mean_period_pct": 0.526,
-    "t_stat": 1.45,
+    "mean_period_pct": 0.511,
+    "t_stat": 1.4,
     "hit_rate_pct": 52.1
    },
    "excess_vs_proxy": {
