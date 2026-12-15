@@ -6,7 +6,7 @@
   "scores": {
     "liquidity": 13,
     "market_flow": -31,
-    "global": -11
+    "global": -10
   },
   "sources": [
     {
@@ -36,8 +36,8 @@
     {
       "name": "Bourse de Casablanca",
       "dataset": "Cours, volumes et secteurs (81 actions) ; MASI (résumés de séance)",
-      "reference_date": "11/12/2026",
-      "status": "OFFICIEL · 66 titres échangés sur 83",
+      "reference_date": "14/12/2026",
+      "status": "OFFICIEL · 65 titres échangés sur 83",
       "freshness": "quotidienne",
       "official_page": "https://www.casablanca-bourse.com/"
     }
@@ -63,112 +63,122 @@
     "confidence": "high"
   },
   "rotation": {
-    "reference_date": "2026-12-11",
+    "reference_date": "2026-12-14",
     "quality": "official_session",
     "source": "Bourse de Casablanca — cours officiels (stock-historical)",
-    "computed_at": "2026-12-12T09:48:44.028187+00:00",
+    "computed_at": "2026-12-15T14:09:43.033831+00:00",
     "min_turnover_mad": 100000,
     "sectors": [
       {
+        "name": "Télécommunications",
+        "change_pct": 2.98
+      },
+      {
+        "name": "Matériels, Logiciels et Services Informatiques",
+        "change_pct": 2.71
+      },
+      {
+        "name": "Bâtiment et Matériaux de Construction",
+        "change_pct": 2.62
+      },
+      {
         "name": "Transport",
-        "change_pct": 1.37
+        "change_pct": -2.23
       },
       {
-        "name": "Sociétés de placement immobilier",
-        "change_pct": 0.53
+        "name": "Ingénieries et Biens d'Equipement Industriels",
+        "change_pct": -2.96
       },
       {
-        "name": "Loisirs et Hôtels",
-        "change_pct": 0.0
-      },
-      {
-        "name": "Pétrole et Gaz",
-        "change_pct": -4.92
-      },
-      {
-        "name": "Assurances",
-        "change_pct": -5.77
-      },
-      {
-        "name": "Electricité",
-        "change_pct": -6.32
+        "name": "Sylviculture et Papier",
+        "change_pct": -3.01
       }
     ],
     "leaders": [
       {
-        "ticker": "RDS",
-        "name": "RESIDENCES DAR SAADA",
-        "change_pct": 1.23
-      },
-      {
-        "ticker": "ARD",
-        "name": "ARADEI CAPITAL",
-        "change_pct": 0.7
-      },
-      {
-        "ticker": "DYT",
-        "name": "DISTY TECHNOLOGIES",
-        "change_pct": 0.12
-      }
-    ],
-    "laggards": [
-      {
-        "ticker": "TMA",
-        "name": "TOTALENERGIES MARKETING MAROC",
-        "change_pct": -8.91
-      },
-      {
-        "ticker": "CMA",
-        "name": "CIMENTS DU MAROC",
-        "change_pct": -6.72
-      },
-      {
-        "ticker": "TQM",
-        "name": "TAQA MOROCCO",
-        "change_pct": -6.65
-      },
-      {
         "ticker": "LHM",
         "name": "HOLCIM MAROC",
-        "change_pct": -6.25
+        "change_pct": 6.53
       },
       {
         "ticker": "CMT",
         "name": "COMPAGNIE MINIERE DE TOUISSIT",
-        "change_pct": -5.6
+        "change_pct": 3.7
+      },
+      {
+        "ticker": "TMA",
+        "name": "TOTALENERGIES MARKETING MAROC",
+        "change_pct": 3.32
+      },
+      {
+        "ticker": "CIH",
+        "name": "CREDIT IMMOBILIER ET HOTELIER",
+        "change_pct": 2.99
+      },
+      {
+        "ticker": "IAM",
+        "name": "ITISSALAT AL-MAGHRIB",
+        "change_pct": 2.98
+      }
+    ],
+    "laggards": [
+      {
+        "ticker": "CRS",
+        "name": "CARTIER SAADA",
+        "change_pct": -2.67
+      },
+      {
+        "ticker": "SNA",
+        "name": "STOKVIS NORD AFRIQUE",
+        "change_pct": -1.89
+      },
+      {
+        "ticker": "ADH",
+        "name": "DOUJA PROMOTION GROUPE ADDOHA",
+        "change_pct": -1.83
+      },
+      {
+        "ticker": "NRJ",
+        "name": "JET ENERGY",
+        "change_pct": -1.76
+      },
+      {
+        "ticker": "JET",
+        "name": "JET CONTRACTORS",
+        "change_pct": -1.21
       }
     ],
     "active": [
       {
-        "ticker": "ATW",
-        "name": "ATTIJARIWAFA BANK",
-        "volume_mad": 83610490.0
+        "ticker": "MNG",
+        "name": "MANAGEM",
+        "volume_mad": 163850548.0
+      },
+      {
+        "ticker": "ATL",
+        "name": "ATLANTASANAD",
+        "volume_mad": 150696165.0
       },
       {
         "ticker": "MSA",
         "name": "SOCIETE D'EXPLOITATION DES PORTS - MARSA MAROC",
-        "volume_mad": 46416863.9
+        "volume_mad": 140492658.5
       },
       {
-        "ticker": "RIS",
-        "name": "RISMA",
-        "volume_mad": 33395531.15
+        "ticker": "CMG",
+        "name": "CMGP GROUP",
+        "volume_mad": 120183644.1
       },
       {
-        "ticker": "BOA",
-        "name": "BANK OF AFRICA",
-        "volume_mad": 27100898.6
-      },
-      {
-        "ticker": "MNG",
-        "name": "MANAGEM",
-        "volume_mad": 25021976.0
+        "ticker": "ATW",
+        "name": "ATTIJARIWAFA BANK",
+        "volume_mad": 10777282.1
       }
     ],
     "breadth": {
-      "advancers": 6,
-      "decliners": 55,
-      "traded": 66,
+      "advancers": 31,
+      "decliners": 24,
+      "traded": 65,
       "listed": 83
     }
   },
@@ -266,7 +276,7 @@
     "status": "experimental",
     "method": "momentum_direction_5d",
     "source_file": "data/backtest.json",
-    "computed_at": "2026-12-12T10:25:26.351565+00:00",
+    "computed_at": "2026-12-15T14:09:43.145682+00:00",
     "history_sessions": 2019,
     "observations": 2014,
     "usable_5d": 1933,
@@ -306,7 +316,7 @@
     "market_flow": 35.0,
     "global": 15.0
   },
-  "retrieved_at": "2026-12-12T10:25:26.266718+00:00",
+  "retrieved_at": "2026-12-15T14:09:42.847177+00:00",
   "market_data_status": "STALE_OR_CURRENT_BY_AS_OF",
   "market_snapshot": {
     "masi": 16185.95,
@@ -316,7 +326,7 @@
     "sessions": 2019
   },
   "global_detail": {
-    "checked_at": "2026-12-12T09:37:35.525559+00:00",
+    "checked_at": "2026-12-15T13:58:09.371244+00:00",
     "verified": true,
     "coverage": 1.0,
     "components": {
@@ -324,10 +334,10 @@
         "series": "DGS10",
         "source": "US_TREASURY",
         "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-        "date": "2026-12-11",
-        "value": 4.88,
-        "change_5obs": -13.0,
-        "score": 15.6,
+        "date": "2026-12-14",
+        "value": 4.86,
+        "change_5obs": -15.0,
+        "score": 18.0,
         "verified": true,
         "failed_sources": []
       },
@@ -335,10 +345,10 @@
         "series": "VIXCLS",
         "source": "CBOE",
         "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-        "date": "2026-12-11",
-        "value": 23.25,
-        "change_5obs": 7.291,
-        "score": -29.2,
+        "date": "2026-12-14",
+        "value": 24.61,
+        "change_5obs": 5.804,
+        "score": -23.2,
         "verified": true,
         "failed_sources": []
       },
@@ -346,10 +356,10 @@
         "series": "DXY",
         "source": "YAHOO_FINANCE",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d",
-        "date": "2026-12-11",
-        "value": 105.51000213623047,
-        "change_5obs": 0.582,
-        "score": -4.7,
+        "date": "2026-12-15",
+        "value": 106.0270004272461,
+        "change_5obs": 1.229,
+        "score": -9.8,
         "verified": true,
         "failed_sources": []
       },
@@ -357,16 +367,16 @@
         "series": "SP500",
         "source": "YAHOO_FINANCE",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1mo&interval=1d",
-        "date": "2026-12-11",
-        "value": 7066.169921875,
-        "change_5obs": -3.164,
-        "score": -25.3,
+        "date": "2026-12-14",
+        "value": 6984.580078125,
+        "change_5obs": -3.295,
+        "score": -26.4,
         "verified": true,
         "failed_sources": []
       }
     },
     "method": "Four equally weighted five-observation risk impulses; experimental diagnostic.",
-    "score": -11,
+    "score": -10,
     "fresh_for_scoring": true
   }
 }

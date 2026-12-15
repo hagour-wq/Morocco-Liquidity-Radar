@@ -1,10 +1,9 @@
 {
-  "run_at": "2026-12-12T09:35:34.460994+00:00",
-  "written": "2026-12-11",
-  "reason": null,
+  "run_at": "2026-12-15T13:57:01.159240+00:00",
+  "written": null,
+  "reason": "séance non clôturée : rien n'est écrit",
   "errors": [],
-  "session_status": "closed",
-  "session_date": "2026-12-11",
-  "masi_live": 16185.9506,
-  "total_sessions": 2019
+  "session_status": "open",
+  "session_date": "2026-12-15",
+  "masi_live": 16252.0293
 }
