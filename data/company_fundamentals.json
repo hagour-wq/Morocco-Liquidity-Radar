@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:04:33.199379+00:00",
+ "generated_at": "2026-12-22T00:41:44.511476+00:00",
  "source_registry": "data/fundamentals_sources.json",
  "listing": "https://www.casablanca-bourse.com/apropos/publications/emetteurs",
  "companies": [
@@ -12,10 +12,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/addoha_2025.pdf",
    "isin": "MA0000011512",
    "shares": 402551254,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -124,9 +124,9 @@
     "revenue_growth_pct": 4.4026,
     "equity_ratio_pct": 45.6638,
     "net_income_growth_pct": 65.4797,
-    "market_cap_mad": 14894396398.0,
-    "implied_per": 32.8273,
-    "implied_pb": 1.5709
+    "market_cap_mad": 14813886147.2,
+    "implied_per": 32.6499,
+    "implied_pb": 1.5624
    }
   },
   {
@@ -138,10 +138,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/adi_2025.pdf",
    "isin": "MA0000011819",
    "shares": 22078588,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -246,9 +246,9 @@
     "revenue_growth_pct": 2.8835,
     "equity_ratio_pct": 41.1224,
     "net_income_growth_pct": 35.0052,
-    "market_cap_mad": 7175541100.0,
-    "implied_per": 17.6043,
-    "implied_pb": 1.7969
+    "market_cap_mad": 6998912396.0,
+    "implied_per": 17.171,
+    "implied_pb": 1.7527
    }
   },
   {
@@ -260,10 +260,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/afi_2025.pdf",
    "isin": "MA0000012114",
    "shares": 291500,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "ocr": {
     "engine": "tesseract",
     "language": "fra",
@@ -338,8 +338,8 @@
     "net_margin_pct": 17.1326,
     "revenue_growth_pct": 1.9528,
     "net_income_growth_pct": -24.0668,
-    "market_cap_mad": 94183650.0,
-    "implied_per": 12.5076
+    "market_cap_mad": 94198225.0,
+    "implied_per": 12.5095
    }
   },
   {
@@ -352,10 +352,10 @@
    "model_note": "courtier en assurance : comptes commerciaux (commissions), modèle société non financière",
    "isin": "MA0000012296",
    "shares": 1000000,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "ocr": {
     "engine": "tesseract",
     "language": "fra",
@@ -558,10 +558,10 @@
    "model_note": "courtier en assurance : comptes commerciaux (commissions), modèle société non financière",
    "isin": "MA0000010944",
    "shares": 200000,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "ocr": {
     "engine": "tesseract",
     "language": "fra",
@@ -684,10 +684,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/akdital_2025.pdf",
    "isin": "MA0000012585",
    "shares": 14159207,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -793,9 +793,9 @@
     "revenue_growth_pct": 49.4017,
     "equity_ratio_pct": 30.8394,
     "net_income_growth_pct": 41.0257,
-    "market_cap_mad": 13904341274.0,
-    "implied_per": 31.3387,
-    "implied_pb": 4.8727
+    "market_cap_mad": 13822217873.4,
+    "implied_per": 31.1536,
+    "implied_pb": 4.8439
    }
   },
   {
@@ -807,10 +807,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/alm_-_resultats_2025.pdf",
    "isin": "MA0000010936",
    "shares": 465954,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -917,9 +917,9 @@
     "revenue_growth_pct": 4.9427,
     "equity_ratio_pct": 26.486,
     "net_income_growth_pct": 69.4045,
-    "market_cap_mad": 852695820.0,
-    "implied_per": 13.6637,
-    "implied_pb": 3.2528
+    "market_cap_mad": 854559636.0,
+    "implied_per": 13.6935,
+    "implied_pb": 3.2599
    }
   },
   {
@@ -931,10 +931,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/aradei_capital_2025.pdf",
    "isin": "MA0000012460",
    "shares": 12568130,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -1051,9 +1051,9 @@
     "ebitda_margin_pct": 73.4639,
     "equity_ratio_pct": 55.3894,
     "net_income_growth_pct": 79.663,
-    "market_cap_mad": 5278614600.0,
-    "implied_per": 9.8774,
-    "implied_pb": 0.9695
+    "market_cap_mad": 5341455250.0,
+    "implied_per": 9.995,
+    "implied_pb": 0.9811
    }
   },
   {
@@ -1065,10 +1065,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/atlantasanad_2025.pdf",
    "isin": "MA0000011710",
    "shares": 60283595,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "ocr": {
     "engine": "tesseract",
     "language": "fra",
@@ -1194,7 +1194,7 @@
     "scope": "consolidated",
     "equity_group_mad": null,
     "revenue_growth_pct": 6.311,
-    "market_cap_mad": 6697507404.5
+    "market_cap_mad": 6631195450.0
    }
   },
   {
@@ -1206,10 +1206,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/awb_2025.pdf",
    "isin": "MA0000012445",
    "shares": 215140839,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -1342,9 +1342,9 @@
     "cost_of_risk_to_loans_pct": 0.8182,
     "pnb_growth_pct": 1.2005,
     "net_income_growth_pct": 11.9982,
-    "market_cap_mad": 143735594535.9,
-    "implied_per": 13.5028,
-    "implied_pb": 2.0702
+    "market_cap_mad": 143068657935.0,
+    "implied_per": 13.4402,
+    "implied_pb": 2.0606
    }
   },
   {
@@ -1356,10 +1356,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/bcp_2025_0.pdf",
    "isin": "MA0000011884",
    "shares": 203312473,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -1492,9 +1492,9 @@
     "cost_of_risk_to_loans_pct": 1.7947,
     "pnb_growth_pct": 5.4058,
     "net_income_growth_pct": 8.6366,
-    "market_cap_mad": 49587912164.7,
-    "implied_per": 11.0113,
-    "implied_pb": 1.3411
+    "market_cap_mad": 49404930939.0,
+    "implied_per": 10.9707,
+    "implied_pb": 1.3362
    }
   },
   {
@@ -1507,10 +1507,10 @@
    "force_ocr": "chiffres coupés dans la couche texte, ex. « 5 514  07 9 »",
    "isin": "MA0000012437",
    "shares": 225404715,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "ocr": {
     "engine": "tesseract",
     "language": "fra",
@@ -2619,9 +2619,9 @@
     "cost_of_risk_to_loans_pct": 1.4241,
     "pnb_growth_pct": 8.667,
     "net_income_growth_pct": 11.266,
-    "market_cap_mad": 40505227285.5,
-    "implied_per": 10.6214,
-    "implied_pb": 1.2541
+    "market_cap_mad": 40550308228.5,
+    "implied_per": 10.6332,
+    "implied_pb": 1.2555
    }
   },
   {
@@ -2633,10 +2633,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/cash_plus_2025.pdf",
    "isin": "MA0000012767",
    "shares": 24553090,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "REJECTED",
    "errors": [
@@ -2714,8 +2714,8 @@
     "eps_current_shares_mad": 9.8682,
     "equity_group_mad": null,
     "net_income_growth_pct": 23.3259,
-    "market_cap_mad": 5033383450.0,
-    "implied_per": 20.7737
+    "market_cap_mad": 4910618000.0,
+    "implied_per": 20.267
    }
   },
   {
@@ -2727,10 +2727,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/cdm_2025.pdf",
    "isin": "MA0000010381",
    "shares": 11626499,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -2880,10 +2880,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/cfg_bank_2025.pdf",
    "isin": "MA0000012627",
    "shares": 35007960,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -3023,10 +3023,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/cih_bank_2025.pdf",
    "isin": "MA0000011454",
    "shares": 38641338,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -3168,10 +3168,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/cmgp_2025.pdf",
    "isin": "MA0000012718",
    "shares": 17000900,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -3288,9 +3288,9 @@
     "ebitda_margin_pct": 16.0697,
     "equity_ratio_pct": 50.6217,
     "net_income_growth_pct": 33.6808,
-    "market_cap_mad": 4190721850.0,
-    "implied_per": 17.1743,
-    "implied_pb": 1.5029
+    "market_cap_mad": 4131218700.0,
+    "implied_per": 16.9305,
+    "implied_pb": 1.4816
    }
   },
   {
@@ -3302,10 +3302,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/cmt_2025.pdf",
    "isin": "MA0000011793",
    "shares": 1681233,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -3399,9 +3399,9 @@
     "net_margin_pct": 28.4546,
     "revenue_growth_pct": 17.7513,
     "equity_ratio_pct": 46.89,
-    "market_cap_mad": 6721569534.0,
-    "implied_per": 34.2125,
-    "implied_pb": 7.4589
+    "market_cap_mad": 6615651855.0,
+    "implied_per": 33.6734,
+    "implied_pb": 7.3414
    }
   },
   {
@@ -3413,10 +3413,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/colorado_rfa_2025.pdf",
    "isin": "MA0000011934",
    "shares": 16117611,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -3495,9 +3495,9 @@
     "revenue_growth_pct": 3.1396,
     "equity_ratio_pct": 61.5537,
     "net_income_growth_pct": 44.4276,
-    "market_cap_mad": 1128071593.89,
-    "implied_per": 17.2279,
-    "implied_pb": 3.1412
+    "market_cap_mad": 1112115159.0,
+    "implied_per": 16.9842,
+    "implied_pb": 3.0968
    }
   },
   {
@@ -3509,10 +3509,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/cartier_saada_2025.pdf",
    "isin": "MA0000011868",
    "shares": 5265000,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "period_end_registry": "2025-12-31",
    "text_source": "pdf_text",
    "status": "VERIFIED",
@@ -3585,8 +3585,8 @@
     "net_margin_pct": -9.2933,
     "revenue_growth_pct": -7.0008,
     "net_income_growth_pct": -547.0025,
-    "market_cap_mad": 94506750.0,
-    "implied_pb": 0.5655
+    "market_cap_mad": 94770000.0,
+    "implied_pb": 0.5671
    }
   },
   {
@@ -3598,10 +3598,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/cosumar_2025.pdf",
    "isin": "MA0000012247",
    "shares": 94487143,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -3706,9 +3706,9 @@
     "revenue_growth_pct": 2.4271,
     "equity_ratio_pct": 49.9535,
     "net_income_growth_pct": -17.2507,
-    "market_cap_mad": 15930532309.8,
-    "implied_per": 22.6382,
-    "implied_pb": 2.8277
+    "market_cap_mad": 15779352881.0,
+    "implied_per": 22.4234,
+    "implied_pb": 2.8008
    }
   },
   {
@@ -3720,10 +3720,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/dari_couspate_2025.pdf",
    "isin": "MA0000011421",
    "shares": 298375,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -3816,10 +3816,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/disty_2025.pdf",
    "isin": "MA0000012536",
    "shares": 998110,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -3888,9 +3888,9 @@
     "revenue_growth_pct": 16.3461,
     "equity_ratio_pct": 38.2316,
     "net_income_growth_pct": 33.6399,
-    "market_cap_mad": 339507116.5,
-    "implied_per": 13.1195,
-    "implied_pb": 1.8348
+    "market_cap_mad": 336462881.0,
+    "implied_per": 13.0018,
+    "implied_pb": 1.8184
    }
   },
   {
@@ -3902,10 +3902,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/eqdom_2025.pdf",
    "isin": "MA0000010357",
    "shares": 1670250,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -4046,10 +4046,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/sgtm_2025.pdf",
    "isin": "MA0000012783",
    "shares": 60000000,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -4166,9 +4166,9 @@
     "revenue_growth_pct": 36.64,
     "equity_ratio_pct": 21.3104,
     "net_income_growth_pct": 127.5407,
-    "market_cap_mad": 32340000000.0,
-    "implied_per": 24.0994,
-    "implied_pb": 9.1088
+    "market_cap_mad": 33840000000.0,
+    "implied_per": 25.2172,
+    "implied_pb": 9.5313
    }
   },
   {
@@ -4180,10 +4180,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/hps_2025.pdf",
    "isin": "MA0000012619",
    "shares": 7406190,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -4314,9 +4314,9 @@
     "revenue_growth_pct": 22.3533,
     "equity_ratio_pct": 39.6803,
     "net_income_growth_pct": 40.4763,
-    "market_cap_mad": 3800116089.0,
-    "implied_per": 35.9255,
-    "implied_pb": 4.6534
+    "market_cap_mad": 3703095000.0,
+    "implied_per": 35.0083,
+    "implied_pb": 4.5346
    }
   },
   {
@@ -4328,10 +4328,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/maroc_telecom_2025_0.pdf",
    "isin": "MA0000011488",
    "shares": 879095340,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "ocr": {
     "engine": "tesseract",
     "language": "fra",
@@ -4546,9 +4546,9 @@
     "revenue_growth_pct": -0.049,
     "equity_ratio_pct": 32.6931,
     "net_income_growth_pct": 286.8962,
-    "market_cap_mad": 76041746910.0,
-    "implied_per": 10.913,
-    "implied_pb": 3.7133
+    "market_cap_mad": 76569204114.0,
+    "implied_per": 10.9887,
+    "implied_pb": 3.7391
    }
   },
   {
@@ -4563,7 +4563,7 @@
    "shares_source": null,
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -4650,10 +4650,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/m2m_group_2025.pdf",
    "isin": "MA0000011678",
    "shares": 647777,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -4755,9 +4755,9 @@
     "revenue_growth_pct": 23.441,
     "equity_ratio_pct": 46.0085,
     "net_income_growth_pct": -63.789,
-    "market_cap_mad": 242916375.0,
-    "implied_per": 45.7869,
-    "implied_pb": 1.5393
+    "market_cap_mad": 239677490.0,
+    "implied_per": 45.1764,
+    "implied_pb": 1.5188
    }
   },
   {
@@ -4769,10 +4769,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/microdata_2025.pdf",
    "isin": "MA0000012163",
    "shares": 1680000,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -4865,10 +4865,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/mle_2025.pdf",
    "isin": "MA0000010035",
    "shares": 2776768,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -4981,10 +4981,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/managem_2025.pdf",
    "isin": "MA0000012866",
    "shares": 118646760,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -5101,9 +5101,9 @@
     "revenue_growth_pct": 54.5658,
     "equity_ratio_pct": 33.2298,
     "net_income_growth_pct": 384.3498,
-    "market_cap_mad": 136443774000.0,
-    "implied_per": 45.451,
-    "implied_pb": 11.8871
+    "market_cap_mad": 138342122160.0,
+    "implied_per": 46.0833,
+    "implied_pb": 12.0525
    }
   },
   {
@@ -5115,10 +5115,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/mox_rfa_2025.pdf",
    "isin": "MA0000010985",
    "shares": 812500,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -5226,9 +5226,9 @@
     "revenue_growth_pct": 6.0865,
     "equity_ratio_pct": 32.9028,
     "net_income_growth_pct": 24.2919,
-    "market_cap_mad": 284375000.0,
-    "implied_per": 18.4097,
-    "implied_pb": 0.8908
+    "market_cap_mad": 283237500.0,
+    "implied_per": 18.3361,
+    "implied_pb": 0.8873
    }
   },
   {
@@ -5240,10 +5240,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/marsa_2025.pdf",
    "isin": "MA0000012312",
    "shares": 73395600,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -5351,9 +5351,9 @@
     "revenue_growth_pct": 15.5096,
     "equity_ratio_pct": 49.2809,
     "net_income_growth_pct": 25.3979,
-    "market_cap_mad": 55641204360.0,
-    "implied_per": 35.0217,
-    "implied_pb": 13.7449
+    "market_cap_mad": 55707260400.0,
+    "implied_per": 35.0633,
+    "implied_pb": 13.7612
    }
   },
   {
@@ -5365,10 +5365,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/oulmes_2025_cp_rfa_2025.pdf",
    "isin": "MA0000010415",
    "shares": 1980000,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -5464,9 +5464,9 @@
     "revenue_growth_pct": 10.5635,
     "equity_ratio_pct": 20.653,
     "net_income_growth_pct": 94.0538,
-    "market_cap_mad": 2383920000.0,
-    "implied_per": 21.2225,
-    "implied_pb": 3.0249
+    "market_cap_mad": 2524500000.0,
+    "implied_per": 22.474,
+    "implied_pb": 3.2033
    }
   },
   {
@@ -5478,10 +5478,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/promopharm_2025.pdf",
    "isin": "MA0000011660",
    "shares": 1000000,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -5575,10 +5575,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/rds_2025.pdf",
    "isin": "MA0000012239",
    "shares": 26208850,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "ocr": {
     "engine": "tesseract",
     "language": "fra",
@@ -5774,10 +5774,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/risma_2025.pdf",
    "isin": "MA0000011462",
    "shares": 16012132,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -5882,9 +5882,9 @@
     "revenue_growth_pct": 29.2581,
     "ebitda_margin_pct": 38.6455,
     "net_income_growth_pct": 47.3151,
-    "market_cap_mad": 4676343150.6,
-    "implied_per": 17.3441,
-    "implied_pb": 2.7705
+    "market_cap_mad": 4595481884.0,
+    "implied_per": 17.0442,
+    "implied_pb": 2.7226
    }
   },
   {
@@ -5896,10 +5896,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/sanlam_rfa_2025.pdf",
    "isin": "MA0000012007",
    "shares": 5341874,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -6002,10 +6002,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/sbm_2025.pdf",
    "isin": "MA0000010365",
    "shares": 2829653,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "ocr": {
     "engine": "tesseract",
     "language": "fra",
@@ -6266,8 +6266,8 @@
     "net_margin_pct": 11.1471,
     "revenue_growth_pct": 7.6015,
     "net_income_growth_pct": 59.4362,
-    "market_cap_mad": 5492356473.0,
-    "implied_per": 15.9961
+    "market_cap_mad": 5251835968.0,
+    "implied_per": 15.2956
    }
   },
   {
@@ -6279,10 +6279,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/sonasid_2025_0.pdf",
    "isin": "MA0000010019",
    "shares": 3900000,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -6389,9 +6389,9 @@
     "revenue_growth_pct": 20.5481,
     "equity_ratio_pct": 36.7286,
     "net_income_growth_pct": 92.4595,
-    "market_cap_mad": 6903000000.0,
-    "implied_per": 25.3949,
-    "implied_pb": 3.4644
+    "market_cap_mad": 6942000000.0,
+    "implied_per": 25.5384,
+    "implied_pb": 3.4839
    }
   },
   {
@@ -6403,10 +6403,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/salafin_2025.pdf",
    "isin": "MA0000011744",
    "shares": 3124119,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -6508,9 +6508,9 @@
     "cost_of_risk_to_loans_pct": 1.0806,
     "pnb_growth_pct": 1.4232,
     "net_income_growth_pct": 3.1885,
-    "market_cap_mad": 1305881742.0,
-    "implied_per": 13.5864,
-    "implied_pb": 1.4996
+    "market_cap_mad": 1268392314.0,
+    "implied_per": 13.1963,
+    "implied_pb": 1.4565
    }
   },
   {
@@ -6522,10 +6522,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/smi_2025.pdf",
    "isin": "MA0000010068",
    "shares": 1645090,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -6604,9 +6604,9 @@
     "revenue_growth_pct": 48.7617,
     "equity_ratio_pct": 78.1544,
     "net_income_growth_pct": 112.6764,
-    "market_cap_mad": 5711752480.0,
-    "implied_per": 14.3834,
-    "implied_pb": 3.4404
+    "market_cap_mad": 5140906250.0,
+    "implied_per": 12.9458,
+    "implied_pb": 3.0965
    }
   },
   {
@@ -6618,10 +6618,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/sna_2025.pdf",
    "isin": "MA0000012700",
    "shares": 17695150,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "ocr": {
     "engine": "tesseract",
     "language": "fra",
@@ -6725,8 +6725,8 @@
     "net_margin_pct": 11.9484,
     "revenue_growth_pct": -34.3814,
     "net_income_growth_pct": 24.9905,
-    "market_cap_mad": 751513020.5,
-    "implied_per": 28.664
+    "market_cap_mad": 735233482.5,
+    "implied_per": 28.0431
    }
   },
   {
@@ -6738,10 +6738,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/snep_2025.pdf",
    "isin": "MA0000011728",
    "shares": 2400000,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -6846,8 +6846,8 @@
     "net_margin_pct": -24.8341,
     "revenue_growth_pct": 17.7409,
     "equity_ratio_pct": 28.476,
-    "market_cap_mad": 538320000.0,
-    "implied_pb": 1.1053
+    "market_cap_mad": 576000000.0,
+    "implied_pb": 1.1826
    }
   },
   {
@@ -6859,10 +6859,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/sothema_2025.pdf",
    "isin": "MA0000012833",
    "shares": 38309500,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -6971,9 +6971,9 @@
     "revenue_growth_pct": 14.5519,
     "equity_ratio_pct": 57.511,
     "net_income_growth_pct": 22.2774,
-    "market_cap_mad": 11950648525.0,
-    "implied_per": 30.9983,
-    "implied_pb": 4.5619
+    "market_cap_mad": 11837635500.0,
+    "implied_per": 30.7052,
+    "implied_pb": 4.5188
    }
   },
   {
@@ -6986,10 +6986,10 @@
    "no_statements": "communiqué de presse (chiffres arrondis en millions, sans bilan ni compte de résultat) ; états financiers renvoyés au rapport financier annuel de l'émetteur",
    "isin": "MA0000012056",
    "shares": 1248515,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "status": "NO_STATEMENTS",
    "reason": "document publié sans états financiers : communiqué de presse (chiffres arrondis en millions, sans bilan ni compte de résultat) ; états financiers renvoyés au rapport financier annuel de l'émetteur"
   },
@@ -7002,10 +7002,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/tgcc_2025.pdf",
    "isin": "MA0000012528",
    "shares": 34674332,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "text_source": "pdf_text",
    "status": "VERIFIED",
    "errors": [],
@@ -7102,9 +7102,9 @@
     "revenue_growth_pct": 57.055,
     "equity_ratio_pct": 31.1653,
     "net_income_growth_pct": 82.452,
-    "market_cap_mad": 19937740900.0,
-    "implied_per": 20.9418,
-    "implied_pb": 4.3876
+    "market_cap_mad": 20284484220.0,
+    "implied_per": 21.306,
+    "implied_pb": 4.4639
    }
   },
   {
@@ -7116,10 +7116,10 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/pemetteur/2026-07/taqa_morocco_2025.pdf",
    "isin": "MA0000012205",
    "shares": 23588542,
-   "shares_source": "bulletin de la cote 2026-12-18",
+   "shares_source": "bulletin de la cote 2026-12-21",
    "listing_exchange": "Casablanca Stock Exchange",
    "listing_country": "MA",
-   "collected_at": "2026-12-18T22:04:33.199379+00:00",
+   "collected_at": "2026-12-22T00:41:44.511476+00:00",
    "period_end_registry": "2025-12-31",
    "text_source": "pdf_text",
    "status": "VERIFIED",
