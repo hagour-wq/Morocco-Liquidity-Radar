@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-22T23:08:53.116534+00:00",
-  "written": "2026-12-22",
+  "run_at": "2026-12-23T22:57:14.765724+00:00",
+  "written": "2026-12-23",
   "reason": null,
   "errors": [],
   "session_status": "closed",
-  "session_date": "2026-12-22",
-  "masi_live": 16123.4491,
-  "total_sessions": 2026
+  "session_date": "2026-12-23",
+  "masi_live": 16112.8576,
+  "total_sessions": 2027
 }

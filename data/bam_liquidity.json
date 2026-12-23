@@ -1,112 +1,8 @@
 {
-  "checked_at": "2026-12-22T23:09:14.512990+00:00",
+  "checked_at": "2026-12-23T22:57:38.003829+00:00",
   "verified": false,
-  "candidates": [
-    {
-      "url": "https://www.finances.gov.ma/Publication/depf/2026/nc_357.pdf",
-      "format": "link"
-    },
-    {
-      "url": "https://www.finances.gov.ma/Publication/depf/2026/NC356.pdf",
-      "format": "link"
-    },
-    {
-      "url": "https://www.finances.gov.ma/Publication/depf/2026/Rap_Act_2025_22Sept2026_16h30.pdf",
-      "format": "link"
-    },
-    {
-      "url": "https://www.finances.gov.ma/Publication/depf/2026/nc355.pdf",
-      "format": "link"
-    },
-    {
-      "url": "https://www.finances.gov.ma/Publication/depf/2026/NC354.pdf",
-      "format": "link"
-    },
-    {
-      "url": "https://www.finances.gov.ma/Publication/depf/2026/nc_353.pdf",
-      "format": "link"
-    },
-    {
-      "url": "https://www.finances.gov.ma/Publication/depf/2026/Rapport_Budget_Genre_Simplifie_Fr_2026.pdf",
-      "format": "link"
-    },
-    {
-      "url": "https://www.finances.gov.ma/Publication/depf/2026/NC352_24Juin2026.pdf",
-      "format": "link"
-    },
-    {
-      "url": "https://www.finances.gov.ma/Publication/depf/2026/nc_351.pdf",
-      "format": "link"
-    },
-    {
-      "url": "https://www.finances.gov.ma/Publication/depf/2026/nc_350.pdf",
-      "format": "link"
-    },
-    {
-      "url": "https://www.finances.gov.ma/Publication/depf/2026/nc_349.pdf",
-      "format": "link"
-    },
-    {
-      "url": "https://www.finances.gov.ma/Publication/depf/2026/conjoncture 348_26février2026.pdf",
-      "format": "link"
-    }
-  ],
-  "pdf_inspections": [
-    {
-      "url": "https://www.finances.gov.ma/Publication/depf/2026/nc_357.pdf",
-      "pages": 52,
-      "bytes": 7851005,
-      "matches": [
-        {
-          "page": 44,
-          "keyword": "injections de liquidité",
-          "context": "st légèrement atténué comparativement au mois précédent, se situant en moyenne hebdomadaire à 135,8 milliards de dirhams après 136,5 milliards en septembre. Dans ce contexte, la Banque Centrale a réduit le volume de ses injections de liquidité qui s’est établi en moyenne hebdomadaire à 149,3 milliards de dirhams après 152,5 milliards en septembre. Les interventions de Bank Al-Maghrib ont porté, essentiellement, sur les avances à 7 jours (53,5 milliards de dirhams après 57,1 milliards en septembre 2026), les opérations de pensions livrées à 1 et 3 mois (45,4 milliards"
-        },
-        {
-          "page": 44,
-          "keyword": "interventions de bank al-maghrib",
-          "context": "illiards en septembre. Dans ce contexte, la Banque Centrale a réduit le volume de ses injections de liquidité qui s’est établi en moyenne hebdomadaire à 149,3 milliards de dirhams après 152,5 milliards en septembre. Les interventions de Bank Al-Maghrib ont porté, essentiellement, sur les avances à 7 jours (53,5 milliards de dirhams après 57,1 milliards en septembre 2026), les opérations de pensions livrées à 1 et 3 mois (45,4 milliards de dirhams après 47,6 milliards en septembre 2026) et les opérations de prêts garantis accordés dans le cadre des programmes de soutien au fin"
-        }
-      ],
-      "numeric_candidates": [
-        {
-          "page": 44,
-          "liquidity_need_current_bn_mad": 135.8,
-          "liquidity_need_previous_bn_mad": 136.5,
-          "injections_current_bn_mad": 149.3,
-          "injections_previous_bn_mad": 152.5
-        }
-      ],
-      "verified": false
-    },
-    {
-      "url": "https://www.finances.gov.ma/Publication/depf/2026/NC356.pdf",
-      "pages": 52,
-      "bytes": 7531507,
-      "matches": [
-        {
-          "page": 45,
-          "keyword": "injections de liquidité",
-          "context": "énué au cours du troisième trimestre 2026, se situant en moyenne hebdomadaire à 131,8 milliards de dirhams après 138,6 milliards au deuxième trimestre 2026. Dans ce contexte, la Banque Centrale a réduit le volume de ses injections de liquidité qui s’est établi en moyenne hebdomadaire à 148,5 milliards de dirhams après 158,7 milliards au deuxième trimestre 2026. Les interventions de Bank Al-Maghrib ont porté, essentiellement, sur les avances à 7 jours (53,2 milliards de dirhams après 59,1 milliards au T2-2026), les opérations de pensions livrées (48,3 milliards de dir"
-        },
-        {
-          "page": 45,
-          "keyword": "interventions de bank al-maghrib",
-          "context": "re 2026. Dans ce contexte, la Banque Centrale a réduit le volume de ses injections de liquidité qui s’est établi en moyenne hebdomadaire à 148,5 milliards de dirhams après 158,7 milliards au deuxième trimestre 2026. Les interventions de Bank Al-Maghrib ont porté, essentiellement, sur les avances à 7 jours (53,2 milliards de dirhams après 59,1 milliards au T2-2026), les opérations de pensions livrées (48,3 milliards de dirhams après 52,2 milliards au T2-2026) et les prêts garantis accordés dans le cadre des programmes de soutien au financement de la TPME (47,1 milliards de dir"
-        }
-      ],
-      "numeric_candidates": [
-        {
-          "page": 45,
-          "liquidity_need_current_bn_mad": 131.8,
-          "liquidity_need_previous_bn_mad": 138.6,
-          "injections_current_bn_mad": 148.5,
-          "injections_previous_bn_mad": 158.7
-        }
-      ],
-      "verified": false
-    }
-  ],
+  "candidates": [],
+  "pdf_inspections": [],
   "metrics": [
     "bank_liquidity_need",
     "total_injections",
@@ -119,18 +15,10 @@
     {
       "url": "https://www.bkam.ma/Marches/Principaux-indicateurs/Marche-monetaire/Marche-monetaire",
       "error": "HTTPError"
+    },
+    {
+      "url": "https://www.finances.gov.ma/fr/Pages/publications.aspx",
+      "error": "URLError"
     }
-  ],
-  "validation": {
-    "cross_report_consistent": false,
-    "reference_period": "2026-08",
-    "report_urls": [
-      "https://www.finances.gov.ma/Publication/depf/2026/nc_357.pdf",
-      "https://www.finances.gov.ma/Publication/depf/2026/NC356.pdf"
-    ],
-    "pages": [
-      44,
-      45
-    ]
-  }
+  ]
 }
