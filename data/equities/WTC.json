@@ -1,0 +1,27 @@
+{
+ "ticker": "WTC",
+ "name": "WATEC",
+ "isin": null,
+ "code_valeur": "WTC",
+ "sector": "Ingénieries et Biens d'Equipement Industriels",
+ "compartment": "Principal B",
+ "shares_outstanding": 5632040,
+ "listing_exchange": "Casablanca Stock Exchange",
+ "listing_country": "MA",
+ "currency": "MAD",
+ "listing_verified_by": "Présence dans la liste officielle live-market/actions de la Bourse de Casablanca",
+ "source": "Bourse de Casablanca",
+ "source_endpoint": "https://www.casablanca-bourse.com/api/boursenova/stock-historical",
+ "updated_at": "2026-12-24T22:57:36.556243+00:00",
+ "corporate_actions_suspected": [],
+ "fields": {
+  "close": "dernier cours (MAD)",
+  "adj_close": "null : non fourni de façon fiable",
+  "volume": "titres échangés",
+  "turnover_mad": "montant échangé (MAD)",
+  "trades": "nombre de transactions"
+ },
+ "rows": [
+{"date":"2026-12-24","open":271.0,"high":287.7,"low":271.0,"close":281.0,"adj_close":null,"volume":637064.0,"turnover_mad":176332596.9,"trades":4416.0,"market_cap_mad":1582603240.0,"collected_at":"2026-12-24T22:57:36.556243+00:00","traded":true,"incomplete_volume":false,"status":"validated"}
+ ]
+}
