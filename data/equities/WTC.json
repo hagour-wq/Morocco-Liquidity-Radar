@@ -12,7 +12,7 @@
  "listing_verified_by": "Présence dans la liste officielle live-market/actions de la Bourse de Casablanca",
  "source": "Bourse de Casablanca",
  "source_endpoint": "https://www.casablanca-bourse.com/api/boursenova/stock-historical",
- "updated_at": "2026-12-24T22:57:36.556243+00:00",
+ "updated_at": "2026-12-25T22:57:15.385010+00:00",
  "corporate_actions_suspected": [],
  "fields": {
   "close": "dernier cours (MAD)",
@@ -22,6 +22,7 @@
   "trades": "nombre de transactions"
  },
  "rows": [
-{"date":"2026-12-24","open":271.0,"high":287.7,"low":271.0,"close":281.0,"adj_close":null,"volume":637064.0,"turnover_mad":176332596.9,"trades":4416.0,"market_cap_mad":1582603240.0,"collected_at":"2026-12-24T22:57:36.556243+00:00","traded":true,"incomplete_volume":false,"status":"validated"}
+{"date":"2026-12-24","open":271.0,"high":287.7,"low":271.0,"close":281.0,"adj_close":null,"volume":637064.0,"turnover_mad":176332596.9,"trades":4416.0,"market_cap_mad":1582603240.0,"collected_at":"2026-12-25T22:57:15.385010+00:00","traded":true,"incomplete_volume":false,"status":"validated"},
+{"date":"2026-12-25","open":276.0,"high":279.85,"low":261.2,"close":274.0,"adj_close":null,"volume":220091.0,"turnover_mad":60092988.35,"trades":2852.0,"market_cap_mad":1543178960.0,"collected_at":"2026-12-25T22:57:15.385010+00:00","traded":true,"incomplete_volume":false,"status":"validated"}
  ]
 }

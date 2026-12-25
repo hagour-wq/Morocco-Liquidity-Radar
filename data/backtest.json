@@ -1,26 +1,26 @@
 {
   "method": "Momentum diagnostic; not a validated investment strategy.",
-  "history_sessions": 2028,
-  "observations": 2023,
+  "history_sessions": 2029,
+  "observations": 2024,
   "gap_policy": "returns only within contiguous market blocks; max calendar gap 10 days",
   "horizons": {
     "1d": {
-      "n": 1946,
+      "n": 1947,
       "directional_accuracy_pct": 55.1,
       "avg_forward_pct": 0.02
     },
     "5d": {
-      "n": 1942,
+      "n": 1943,
       "directional_accuracy_pct": 54.3,
       "avg_forward_pct": 0.11
     },
     "10d": {
-      "n": 1937,
+      "n": 1938,
       "directional_accuracy_pct": 53.0,
       "avg_forward_pct": 0.22
     },
     "20d": {
-      "n": 1927,
+      "n": 1928,
       "directional_accuracy_pct": 53.5,
       "avg_forward_pct": 0.45
     }
@@ -29,7 +29,7 @@
     "risk_on_like": 171,
     "risk_off_like": 164
   },
-  "usable_5d": 1942,
+  "usable_5d": 1943,
   "directional_accuracy_5d_pct": 54.3,
   "sample_warning": "Interpret only after sufficient historical depth; no transaction costs or execution model.",
   "series": [
@@ -16063,7 +16063,7 @@
       "fwd_1d_pct": 0.71,
       "fwd_5d_pct": 0.61,
       "fwd_10d_pct": -2.7,
-      "fwd_20d_pct": null
+      "fwd_20d_pct": -2.93
     },
     {
       "date": "2026-11-30",
@@ -16142,7 +16142,7 @@
       "score": -51,
       "fwd_1d_pct": 1.15,
       "fwd_5d_pct": -0.2,
-      "fwd_10d_pct": null,
+      "fwd_10d_pct": -0.24,
       "fwd_20d_pct": null
     },
     {
@@ -16181,7 +16181,7 @@
       "date": "2026-12-18",
       "score": -2,
       "fwd_1d_pct": 0.06,
-      "fwd_5d_pct": null,
+      "fwd_5d_pct": -0.04,
       "fwd_10d_pct": null,
       "fwd_20d_pct": null
     },
@@ -16212,6 +16212,14 @@
     {
       "date": "2026-12-24",
       "score": 6,
+      "fwd_1d_pct": -0.23,
+      "fwd_5d_pct": null,
+      "fwd_10d_pct": null,
+      "fwd_20d_pct": null
+    },
+    {
+      "date": "2026-12-25",
+      "score": -3,
       "fwd_1d_pct": null,
       "fwd_5d_pct": null,
       "fwd_10d_pct": null,

@@ -34813,5 +34813,23 @@
     "volume_global_mad": 1529257304.49,
     "breadth_source": "Bourse de Casablanca — Résumé de séance (PDF)",
     "control": "validated"
+  },
+  {
+    "date": "2026-12-25",
+    "masi": 16147.2706,
+    "masi_previous_close": 16184.6038,
+    "masi_high": 16266.5851,
+    "masi_low": 16140.8139,
+    "volume_mad": null,
+    "volume_mad_official": 762928478.93,
+    "breadth": 0.619,
+    "advancers": 39,
+    "decliners": 24,
+    "instruments": 84,
+    "source": "Bourse de Casablanca (live-market, séance clôturée)",
+    "masi_source": "Bourse de Casablanca (live-market, séance clôturée)",
+    "source_url": "https://www.casablanca-bourse.com/live-market/indices/cours?symbol=MASI",
+    "quality": "official_session_close",
+    "collected_at": "2026-12-25T22:56:19.741946+00:00"
   }
 ]
