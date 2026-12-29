@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T22:57:14.794832+00:00",
+  "checked_at": "2026-12-29T02:17:50.867680+00:00",
   "verified": true,
   "coverage": 1.0,
   "components": {
@@ -7,10 +7,10 @@
       "series": "DGS10",
       "source": "US_TREASURY",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "value": 5.04,
-      "change_5obs": 5.0,
-      "score": -6.0,
+      "change_5obs": 6.0,
+      "score": -7.2,
       "verified": true,
       "failed_sources": []
     },
@@ -29,10 +29,10 @@
       "series": "DXY",
       "source": "YAHOO_FINANCE",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d",
-      "date": "2026-12-24",
-      "value": 106.05999755859375,
-      "change_5obs": 0.009,
-      "score": -0.1,
+      "date": "2026-12-29",
+      "value": 106.35900115966797,
+      "change_5obs": 0.065,
+      "score": -0.5,
       "verified": true,
       "failed_sources": []
     },
@@ -40,14 +40,14 @@
       "series": "SP500",
       "source": "YAHOO_FINANCE",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1mo&interval=1d",
-      "date": "2026-12-24",
-      "value": 7430.93017578125,
-      "change_5obs": 3.256,
-      "score": 26.0,
+      "date": "2026-12-28",
+      "value": 7418.97021484375,
+      "change_5obs": 1.611,
+      "score": 12.9,
       "verified": true,
       "failed_sources": []
     }
   },
   "method": "Four equally weighted five-observation risk impulses; experimental diagnostic.",
-  "score": 30
+  "score": 26
 }

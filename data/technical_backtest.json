@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T23:42:22.255550+00:00",
+ "generated_at": "2026-12-29T02:37:14.242506+00:00",
  "status": "RESEARCH_ONLY",
  "proxy_validation": {
-  "pairs": 771,
+  "pairs": 772,
   "correlation": 0.986,
   "mean_abs_gap_bp": 10.7,
   "note": "Rendements quotidiens du proxy vs MASI officiel/secondaire sur les séances communes."
@@ -20,9 +20,9 @@
   "5": {
    "period": {
     "start": "2024-01-19",
-    "end": "2026-12-21",
-    "years": 2.92,
-    "rebalances": 143
+    "end": "2026-12-28",
+    "years": 2.94,
+    "rebalances": 144
    },
    "parameters": {
     "hold_sessions": 5,
@@ -33,12 +33,12 @@
     "eligibility": "catégorie ÉLIGIBLE à la date du signal (montant moyen 20 j ≥ 1 M MAD)"
    },
    "strategy": {
-    "total_return_pct": 17.92,
-    "annualized_return_pct": 5.81,
-    "annualized_volatility_pct": 24.08,
-    "max_drawdown_pct": -48.86,
-    "sharpe": 0.15,
-    "periods": 143,
+    "total_return_pct": 17.73,
+    "annualized_return_pct": 5.71,
+    "annualized_volatility_pct": 24.0,
+    "max_drawdown_pct": -48.95,
+    "sharpe": 0.14,
+    "periods": 144,
     "equity_curve": [
      1.0,
      0.97529,
@@ -183,16 +183,17 @@
      1.23834,
      1.20729,
      1.19251,
-     1.17922
+     1.17922,
+     1.17731
     ]
    },
    "equal_weight_universe": {
-    "total_return_pct": 63.81,
-    "annualized_return_pct": 18.41,
-    "annualized_volatility_pct": 18.75,
+    "total_return_pct": 65.33,
+    "annualized_return_pct": 18.65,
+    "annualized_volatility_pct": 18.69,
     "max_drawdown_pct": -29.75,
-    "sharpe": 0.86,
-    "periods": 143,
+    "sharpe": 0.88,
+    "periods": 144,
     "equity_curve": [
      1.0,
      0.97819,
@@ -337,16 +338,17 @@
      1.72299,
      1.69619,
      1.66894,
-     1.63812
+     1.63812,
+     1.65326
     ]
    },
    "cap_weighted_proxy_masi": {
-    "total_return_pct": 31.13,
-    "annualized_return_pct": 9.72,
-    "annualized_volatility_pct": 16.55,
+    "total_return_pct": 31.5,
+    "annualized_return_pct": 9.76,
+    "annualized_volatility_pct": 16.49,
     "max_drawdown_pct": -17.52,
-    "sharpe": 0.45,
-    "periods": 143,
+    "sharpe": 0.46,
+    "periods": 144,
     "equity_curve": [
      1.0,
      0.99696,
@@ -491,16 +493,17 @@
      1.36018,
      1.35673,
      1.33397,
-     1.31129
+     1.31129,
+     1.31502
     ]
    },
    "masi_official": {
-    "total_return_pct": 27.41,
-    "annualized_return_pct": 8.65,
-    "annualized_volatility_pct": 15.92,
+    "total_return_pct": 27.69,
+    "annualized_return_pct": 8.67,
+    "annualized_volatility_pct": 15.86,
     "max_drawdown_pct": -19.41,
     "sharpe": 0.4,
-    "periods": 143,
+    "periods": 144,
     "equity_curve": [
      1.0,
      0.99572,
@@ -645,29 +648,30 @@
      1.3206,
      1.31235,
      1.29062,
-     1.27414
+     1.27414,
+     1.27688
     ]
    },
    "excess_vs_masi": {
-    "mean_period_pct": -0.021,
-    "t_stat": -0.12,
-    "hit_rate_pct": 40.6
+    "mean_period_pct": -0.024,
+    "t_stat": -0.14,
+    "hit_rate_pct": 40.3
    },
    "excess_vs_proxy": {
-    "mean_period_pct": -0.044,
-    "t_stat": -0.25,
-    "hit_rate_pct": 44.1
+    "mean_period_pct": -0.046,
+    "t_stat": -0.26,
+    "hit_rate_pct": 43.8
    },
    "quintiles": {
-    "Q1": 0.918,
-    "Q2": 0.566,
-    "Q3": 0.37,
-    "Q4": 0.201,
-    "Q5": 0.131
+    "Q1": 0.906,
+    "Q2": 0.572,
+    "Q3": 0.371,
+    "Q4": 0.213,
+    "Q5": 0.143
    },
    "q1_minus_q5": {
-    "mean_period_pct": 0.792,
-    "t_stat": 2.8
+    "mean_period_pct": 0.76,
+    "t_stat": 2.7
    },
    "avg_turnover_pct": 46.5,
    "avg_positions": 9.6,
@@ -815,15 +819,16 @@
     "2026-11-30",
     "2026-12-07",
     "2026-12-14",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-28"
    ]
   },
   "10": {
    "period": {
     "start": "2024-01-19",
-    "end": "2026-12-14",
-    "years": 2.9,
-    "rebalances": 71
+    "end": "2026-12-28",
+    "years": 2.94,
+    "rebalances": 72
    },
    "parameters": {
     "hold_sessions": 10,
@@ -834,12 +839,12 @@
     "eligibility": "catégorie ÉLIGIBLE à la date du signal (montant moyen 20 j ≥ 1 M MAD)"
    },
    "strategy": {
-    "total_return_pct": 74.08,
-    "annualized_return_pct": 21.05,
-    "annualized_volatility_pct": 26.97,
-    "max_drawdown_pct": -30.2,
-    "sharpe": 0.7,
-    "periods": 71,
+    "total_return_pct": 73.05,
+    "annualized_return_pct": 20.5,
+    "annualized_volatility_pct": 26.81,
+    "max_drawdown_pct": -30.61,
+    "sharpe": 0.68,
+    "periods": 72,
     "equity_curve": [
      1.0,
      0.98828,
@@ -912,16 +917,17 @@
      1.8939,
      1.95816,
      1.82833,
-     1.74083
+     1.74083,
+     1.73054
     ]
    },
    "equal_weight_universe": {
-    "total_return_pct": 68.13,
-    "annualized_return_pct": 19.61,
-    "annualized_volatility_pct": 21.24,
-    "max_drawdown_pct": -27.62,
-    "sharpe": 0.82,
-    "periods": 71,
+    "total_return_pct": 66.7,
+    "annualized_return_pct": 18.98,
+    "annualized_volatility_pct": 21.12,
+    "max_drawdown_pct": -28.23,
+    "sharpe": 0.79,
+    "periods": 72,
     "equity_curve": [
      1.0,
      0.97906,
@@ -994,16 +1000,17 @@
      1.73367,
      1.81654,
      1.73461,
-     1.68129
+     1.68129,
+     1.66705
     ]
    },
    "cap_weighted_proxy_masi": {
-    "total_return_pct": 33.06,
-    "annualized_return_pct": 10.34,
-    "annualized_volatility_pct": 17.46,
-    "max_drawdown_pct": -15.69,
-    "sharpe": 0.46,
-    "periods": 71,
+    "total_return_pct": 31.18,
+    "annualized_return_pct": 9.67,
+    "annualized_volatility_pct": 17.38,
+    "max_drawdown_pct": -16.88,
+    "sharpe": 0.43,
+    "periods": 72,
     "equity_curve": [
      1.0,
      0.98149,
@@ -1076,16 +1083,17 @@
      1.38706,
      1.42261,
      1.35674,
-     1.33059
+     1.33059,
+     1.3118
     ]
    },
    "masi_official": {
-    "total_return_pct": 29.06,
-    "annualized_return_pct": 9.19,
-    "annualized_volatility_pct": 16.73,
-    "max_drawdown_pct": -18.31,
-    "sharpe": 0.41,
-    "periods": 71,
+    "total_return_pct": 27.69,
+    "annualized_return_pct": 8.67,
+    "annualized_volatility_pct": 16.64,
+    "max_drawdown_pct": -19.18,
+    "sharpe": 0.39,
+    "periods": 72,
     "equity_curve": [
      1.0,
      0.98489,
@@ -1158,29 +1166,30 @@
      1.32451,
      1.36763,
      1.3206,
-     1.29062
+     1.29062,
+     1.27688
     ]
    },
    "excess_vs_masi": {
-    "mean_period_pct": 0.511,
-    "t_stat": 1.4,
-    "hit_rate_pct": 52.1
+    "mean_period_pct": 0.51,
+    "t_stat": 1.42,
+    "hit_rate_pct": 52.8
    },
    "excess_vs_proxy": {
-    "mean_period_pct": 0.463,
-    "t_stat": 1.28,
-    "hit_rate_pct": 57.7
+    "mean_period_pct": 0.468,
+    "t_stat": 1.31,
+    "hit_rate_pct": 58.3
    },
    "quintiles": {
-    "Q1": 1.596,
-    "Q2": 1.194,
-    "Q3": 0.904,
-    "Q4": 0.659,
-    "Q5": 0.294
+    "Q1": 1.579,
+    "Q2": 1.173,
+    "Q3": 0.874,
+    "Q4": 0.651,
+    "Q5": 0.256
    },
    "q1_minus_q5": {
-    "mean_period_pct": 1.176,
-    "t_stat": 2.15
+    "mean_period_pct": 1.205,
+    "t_stat": 2.23
    },
    "avg_turnover_pct": 50.0,
    "avg_positions": 9.5,
@@ -1256,15 +1265,16 @@
     "2026-10-29",
     "2026-11-13",
     "2026-11-30",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-28"
    ]
   },
   "20": {
    "period": {
     "start": "2024-01-19",
-    "end": "2026-11-30",
-    "years": 2.86,
-    "rebalances": 35
+    "end": "2026-12-28",
+    "years": 2.94,
+    "rebalances": 36
    },
    "parameters": {
     "hold_sessions": 20,
@@ -1275,12 +1285,12 @@
     "eligibility": "catégorie ÉLIGIBLE à la date du signal (montant moyen 20 j ≥ 1 M MAD)"
    },
    "strategy": {
-    "total_return_pct": 139.46,
-    "annualized_return_pct": 35.65,
-    "annualized_volatility_pct": 24.96,
-    "max_drawdown_pct": -19.01,
-    "sharpe": 1.34,
-    "periods": 35,
+    "total_return_pct": 127.05,
+    "annualized_return_pct": 32.16,
+    "annualized_volatility_pct": 25.05,
+    "max_drawdown_pct": -22.27,
+    "sharpe": 1.19,
+    "periods": 36,
     "equity_curve": [
      1.0,
      1.03746,
@@ -1317,16 +1327,17 @@
      2.6515,
      2.45104,
      2.36574,
-     2.39459
+     2.39459,
+     2.27051
     ]
    },
    "equal_weight_universe": {
-    "total_return_pct": 66.22,
-    "annualized_return_pct": 19.42,
-    "annualized_volatility_pct": 19.06,
-    "max_drawdown_pct": -25.51,
-    "sharpe": 0.9,
-    "periods": 35,
+    "total_return_pct": 59.28,
+    "annualized_return_pct": 17.15,
+    "annualized_volatility_pct": 19.1,
+    "max_drawdown_pct": -28.62,
+    "sharpe": 0.78,
+    "periods": 36,
     "equity_curve": [
      1.0,
      1.02103,
@@ -1363,16 +1374,17 @@
      1.88999,
      1.75618,
      1.67424,
-     1.66223
+     1.66223,
+     1.59279
     ]
    },
    "cap_weighted_proxy_masi": {
-    "total_return_pct": 32.97,
-    "annualized_return_pct": 10.46,
-    "annualized_volatility_pct": 14.84,
-    "max_drawdown_pct": -15.18,
-    "sharpe": 0.55,
-    "periods": 35,
+    "total_return_pct": 28.56,
+    "annualized_return_pct": 8.92,
+    "annualized_volatility_pct": 14.85,
+    "max_drawdown_pct": -17.99,
+    "sharpe": 0.45,
+    "periods": 36,
     "equity_curve": [
      1.0,
      1.01211,
@@ -1409,16 +1421,17 @@
      1.49737,
      1.42234,
      1.35942,
-     1.3297
+     1.3297,
+     1.28565
     ]
    },
    "masi_official": {
-    "total_return_pct": 32.06,
-    "annualized_return_pct": 10.2,
-    "annualized_volatility_pct": 14.26,
-    "max_drawdown_pct": -16.41,
-    "sharpe": 0.56,
-    "periods": 35,
+    "total_return_pct": 27.69,
+    "annualized_return_pct": 8.67,
+    "annualized_volatility_pct": 14.28,
+    "max_drawdown_pct": -19.18,
+    "sharpe": 0.45,
+    "periods": 36,
     "equity_curve": [
      1.0,
      1.01468,
@@ -1455,31 +1468,32 @@
      1.45981,
      1.38582,
      1.32451,
-     1.3206
+     1.3206,
+     1.27688
     ]
    },
    "excess_vs_masi": {
-    "mean_period_pct": 1.885,
-    "t_stat": 2.54,
-    "hit_rate_pct": 68.6
+    "mean_period_pct": 1.781,
+    "t_stat": 2.44,
+    "hit_rate_pct": 66.7
    },
    "excess_vs_proxy": {
-    "mean_period_pct": 1.859,
-    "t_stat": 2.52,
-    "hit_rate_pct": 65.7
+    "mean_period_pct": 1.755,
+    "t_stat": 2.42,
+    "hit_rate_pct": 63.9
    },
    "quintiles": {
-    "Q1": 3.413,
-    "Q2": 3.235,
-    "Q3": 2.292,
-    "Q4": 0.395,
-    "Q5": -0.061
+    "Q1": 3.258,
+    "Q2": 3.006,
+    "Q3": 2.117,
+    "Q4": 0.181,
+    "Q5": -0.096
    },
    "q1_minus_q5": {
-    "mean_period_pct": 3.372,
-    "t_stat": 2.78
+    "mean_period_pct": 3.247,
+    "t_stat": 2.74
    },
-   "avg_turnover_pct": 60.3,
+   "avg_turnover_pct": 60.6,
    "avg_positions": 9.5,
    "cash_periods": 0,
    "dates": [
@@ -1517,7 +1531,8 @@
     "2026-09-02",
     "2026-10-01",
     "2026-10-29",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-28"
    ]
   }
  },
