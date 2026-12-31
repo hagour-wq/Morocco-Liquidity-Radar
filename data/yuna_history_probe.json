@@ -1,19 +1,20 @@
 {
-  "checked_at": "2026-12-29T23:56:32.425317+00:00",
+  "checked_at": "2026-12-31T00:02:02.769746+00:00",
   "url": "https://www.yuna.ma/bourse/en-direct",
   "status": "REACHABLE_HTML_DISCOVERY",
   "access": true,
   "source_policy": "No undocumented CSV endpoints and no fabricated historical bars",
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "bytes": 188320,
+  "bytes": 188314,
   "has_casablanca": true,
   "has_isin": true,
   "has_mad": true,
   "historical_ui": true,
   "dates_sample": [
     "2015-12-29",
-    "2026-12-29"
+    "2026-12-31",
+    "2026-12-30"
   ],
   "relevant_links": [
     "/bourse",
@@ -24,8 +25,8 @@
     "/bourse/bcp",
     "/bourse/bank-of-africa",
     "/bourse/lafargeholcim-maroc",
-    "/bourse/taqa-morocco",
     "/bourse/sgtm-s-a",
+    "/bourse/taqa-morocco",
     "/bourse/tgcc-s-a",
     "/bourse/ciments-du-maroc",
     "/bourse/sanlam-maroc",
@@ -48,8 +49,8 @@
     "/bourse/auto-nejma",
     "/bourse/laprophan",
     "/bourse/aradei-capital",
-    "/bourse/societe-des-boissons-du-maroc",
     "/bourse/cash-plus-s-a",
+    "/bourse/societe-des-boissons-du-maroc",
     "/bourse/smi",
     "/bourse/risma",
     "/bourse/t2s-group-holding",
