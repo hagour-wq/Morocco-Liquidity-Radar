@@ -34876,5 +34876,22 @@
     "source_url": "https://www.casablanca-bourse.com/sites/default/files/editionstatistique/2026-12/fr/resume_seance_20261229.pdf",
     "quality": "official_session_summary",
     "control": "validated"
+  },
+  {
+    "date": "2026-12-30",
+    "source": "Bourse de Casablanca — Résumé de séance (PDF)",
+    "masi": 16310.72,
+    "masi_source": "Bourse de Casablanca — Résumé de séance (PDF)",
+    "masi_daily_pct_published": 0.44,
+    "volume_mad": 288527772.96,
+    "volume_source": "Bourse de Casablanca — Résumé de séance (PDF) — marché central actions",
+    "volume_global_mad": 11470658118.16,
+    "breadth": 0.6364,
+    "advancers": 42,
+    "decliners": 24,
+    "breadth_source": "Bourse de Casablanca — Résumé de séance (PDF)",
+    "source_url": "https://www.casablanca-bourse.com/sites/default/files/editionstatistique/2026-12/fr/resume_seance_20261230.pdf",
+    "quality": "official_session_summary",
+    "control": "validated"
   }
 ]
