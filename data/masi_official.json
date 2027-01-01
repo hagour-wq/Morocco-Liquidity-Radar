@@ -41136,7 +41136,24 @@
    "url": "https://www.casablanca-bourse.com/sites/default/files/editionstatistique/2026-12/fr/resume_seance_20261230.pdf",
    "collected_at": "2026-12-31T00:53:30.324809+00:00",
    "parser_version": 2,
-   "implied_daily_pct": 0.4418,
+   "status": "validated",
+   "implied_daily_pct": 0.4418
+  },
+  "2026-12-31": {
+   "date": "2026-12-31",
+   "printed_date": "2026-12-31",
+   "masi": 16321.97,
+   "masi_daily_pct": 0.07,
+   "central_actions_mad": 1214754965.59,
+   "volume_global_mad": 1215661387.59,
+   "advancers": 36,
+   "decliners": 38,
+   "unchanged": 10,
+   "instruments_listed": 84,
+   "url": "https://www.casablanca-bourse.com/sites/default/files/editionstatistique/2026-12/fr/resume_seance_20261231.pdf",
+   "collected_at": "2027-01-01T01:12:03.136767+00:00",
+   "parser_version": 2,
+   "implied_daily_pct": 0.069,
    "status": "validated"
   }
  },
@@ -43711,9 +43728,10 @@
   "2026-12-25": "https://www.casablanca-bourse.com/sites/default/files/editionstatistique/2026-12/fr/resume_seance_20261225.pdf",
   "2026-12-28": "https://www.casablanca-bourse.com/sites/default/files/editionstatistique/2026-12/fr/resume_seance_20261228.pdf",
   "2026-12-29": "https://www.casablanca-bourse.com/sites/default/files/editionstatistique/2026-12/fr/resume_seance_20261229.pdf",
-  "2026-12-30": "https://www.casablanca-bourse.com/sites/default/files/editionstatistique/2026-12/fr/resume_seance_20261230.pdf"
+  "2026-12-30": "https://www.casablanca-bourse.com/sites/default/files/editionstatistique/2026-12/fr/resume_seance_20261230.pdf",
+  "2026-12-31": "https://www.casablanca-bourse.com/sites/default/files/editionstatistique/2026-12/fr/resume_seance_20261231.pdf"
  },
  "listing_complete": true,
- "updated_at": "2026-12-31T00:53:30.324809+00:00",
+ "updated_at": "2027-01-01T01:12:03.136767+00:00",
  "source": "Bourse de Casablanca — Résumé de séance (PDF)"
 }
