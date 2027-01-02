@@ -276,7 +276,7 @@
     "status": "experimental",
     "method": "momentum_direction_5d",
     "source_file": "data/backtest.json",
-    "computed_at": "2027-01-01T01:12:25.833581+00:00",
+    "computed_at": "2027-01-02T01:04:49.553727+00:00",
     "history_sessions": 2033,
     "observations": 2028,
     "usable_5d": 1947,
@@ -316,7 +316,7 @@
     "market_flow": 35.0,
     "global": 15.0
   },
-  "retrieved_at": "2027-01-01T01:12:25.731432+00:00",
+  "retrieved_at": "2027-01-02T01:04:49.446869+00:00",
   "market_data_status": "STALE_OR_CURRENT_BY_AS_OF",
   "market_snapshot": {
     "masi": 16321.97,
